@@ -4,15 +4,17 @@
  "items": [
   {
    "slot": "2026-12-26 09:00",
-   "id": "whyus",
+   "order": 1,
+   "id": "bases",
    "type": "reel",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/whyus.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/bases.mp4"
    ],
-   "caption": "5.0 on Google. 500+ events. One flat fee. Weddings from $2,034.\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
+   "caption": "Music, mic, lights, visuals. Got all your bases covered? ⚾ One DJ, one flat fee. Wedding packages from $2,034 (live visuals come with Premium and Ultimate).\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
   },
   {
-   "slot": "2026-12-26 09:30",
+   "slot": "2026-12-26 09:00",
+   "order": 2,
    "id": "story-rv-sydney-1",
    "type": "story",
    "media": [
@@ -20,31 +22,17 @@
    ]
   },
   {
-   "slot": "2026-12-26 10:00",
-   "id": "story-c-venue-1",
+   "slot": "2026-12-26 09:00",
+   "order": 3,
+   "id": "story-whyus",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-venue-1.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-26 10:30",
-   "id": "story-c-venue-2",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-venue-2.jpg"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/whyus.mp4"
    ]
   },
   {
    "slot": "2026-12-26 11:00",
-   "id": "story-p-dates-1",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/p-dates-1.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-26 11:30",
+   "order": 1,
    "id": "c-timeline",
    "type": "carousel",
    "media": [
@@ -56,23 +44,67 @@
    "caption": "A simple music timeline for the whole day. Save it, then send it to your partner.\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
   },
   {
-   "slot": "2026-12-26 12:00",
-   "id": "story-c-private-1",
+   "slot": "2026-12-26 11:00",
+   "order": 2,
+   "id": "story-c-venue-1",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-private-1.jpg"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-venue-1.jpg"
    ]
   },
   {
-   "slot": "2026-12-26 12:30",
-   "id": "story-c-private-2",
+   "slot": "2026-12-26 11:00",
+   "order": 3,
+   "id": "story-p-dates-1",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-private-2.jpg"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/p-dates-1.jpg"
    ]
   },
   {
    "slot": "2026-12-26 13:00",
+   "order": 1,
+   "id": "c-all",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-all-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-all-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-all-3.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-all-4.jpg"
+   ],
+   "caption": "What does HERSKY actually do? Here's the whole list, with prices.\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawaevents #ottawadj #eventplanner #djlife #hersky"
+  },
+  {
+   "slot": "2026-12-26 13:00",
+   "order": 2,
+   "id": "story-c-all-2",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-all-2.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-26 13:00",
+   "order": 3,
+   "id": "story-review1",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/review1.mp4"
+   ]
+  },
+  {
+   "slot": "2026-12-26 16:00",
+   "order": 1,
+   "id": "planner",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/planner.mp4"
+   ],
+   "caption": "Every couple asks these three 😂 QR song requests and a do-not-play list. The planner is free for our couples. What's on your do-not-play list?\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
+  },
+  {
+   "slot": "2026-12-26 16:00",
+   "order": 2,
    "id": "story-rv-jordan-1",
    "type": "story",
    "media": [
@@ -80,7 +112,8 @@
    ]
   },
   {
-   "slot": "2026-12-26 13:30",
+   "slot": "2026-12-26 16:00",
+   "order": 3,
    "id": "story-c-vj-1",
    "type": "story",
    "media": [
@@ -88,126 +121,8 @@
    ]
   },
   {
-   "slot": "2026-12-26 14:00",
-   "id": "djdonts",
-   "type": "reel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/djdonts.mp4"
-   ],
-   "caption": "New DJs: stop doing these. Which one are you guilty of?\n\n🎧 Lessons from $350/month: beatmasterdj.ca/mentorship\n\n#djtips #learntodj #djlife #ottawadj #hersky"
-  },
-  {
-   "slot": "2026-12-26 14:30",
-   "id": "story-c-vj-2",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-vj-2.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-26 15:00",
-   "id": "story-c-edm-1",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-edm-1.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-26 15:30",
-   "id": "story-c-edm-2",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-edm-2.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-26 16:00",
-   "id": "story-rv-ben-1",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/rv-ben-1.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-26 16:30",
-   "id": "c-mentor",
-   "type": "carousel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-mentor-1.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-mentor-2.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-mentor-3.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-mentor-4.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-mentor-5.jpg"
-   ],
-   "caption": "Three monthly tracks, one teacher: a working DJ.\n\nHobbyist $400/month · Performer $375/month · Pro $350/month\nOttawa or online.\n\n🎧 beatmasterdj.ca/mentorship\n\n#djtips #learntodj #djlife #ottawadj #hersky"
-  },
-  {
-   "slot": "2026-12-26 17:00",
-   "id": "story-c-web-1",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-web-1.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-26 17:30",
-   "id": "story-c-web-2",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-web-2.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-26 18:00",
-   "id": "story-c-web-3",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-web-3.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-26 18:30",
-   "id": "story-rv-sergiu-1",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/rv-sergiu-1.jpg"
-   ]
-  },
-  {
    "slot": "2026-12-26 19:00",
-   "id": "classic",
-   "type": "reel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/classic.mp4"
-   ],
-   "caption": "What $2,825 gets you: 6 hours, ceremony to last dance, live mixed.\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
-  },
-  {
-   "slot": "2026-12-26 19:30",
-   "id": "story-c-school-1",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-school-1.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-26 20:00",
-   "id": "story-c-school-2",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-school-2.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-26 20:30",
-   "id": "story-rv-joseph-1",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/rv-joseph-1.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-26 21:00",
+   "order": 1,
    "id": "c-firstdance",
    "type": "carousel",
    "media": [
@@ -220,7 +135,580 @@
    "caption": "Still picking your first dance? Start here. Tell us your song 👇\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
   },
   {
-   "slot": "2026-12-26 21:30",
+   "slot": "2026-12-26 19:00",
+   "order": 2,
+   "id": "story-c-vj-2",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-vj-2.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-26 19:00",
+   "order": 3,
+   "id": "story-rv-ben-1",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/rv-ben-1.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-26 21:00",
+   "order": 1,
+   "id": "vjapp",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/vjapp.mp4"
+   ],
+   "caption": "The light show behind the DJ is an app we built. It hears the track and moves by itself. HERSKY VJ: $69.99 CAD once, or $9/month for every HERSKY app. The free demo runs 15 minutes at a time.\n\n🎛️ hersky.info/vj\n🌐 Everything HERSKY: hersky.info\n\n#vj #livevisuals #djlife #visuals #hersky"
+  },
+  {
+   "slot": "2026-12-26 21:00",
+   "order": 2,
+   "id": "story-classic",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/classic.mp4"
+   ]
+  },
+  {
+   "slot": "2026-12-26 21:00",
+   "order": 3,
+   "id": "story-p-return20-1",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/p-return20-1.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-27 09:00",
+   "order": 1,
+   "id": "c-apps",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-apps-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-apps-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-apps-3.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-apps-4.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-apps-5.jpg"
+   ],
+   "caption": "The HERSKY apps, with real prices (CAD). Buy once, or $9/month for all of them, renews monthly, cancel any time.\n\n🎛️ Try them free: hersky.info/shop\n🌐 Everything HERSKY: hersky.info\n\n#djapps #djlife #musicproducer #beatmaking #hersky"
+  },
+  {
+   "slot": "2026-12-27 09:00",
+   "order": 2,
+   "id": "story-bases",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/bases.mp4"
+   ]
+  },
+  {
+   "slot": "2026-12-27 09:00",
+   "order": 3,
+   "id": "story-c-apps-2",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-apps-2.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-27 11:00",
+   "order": 1,
+   "id": "c-venue",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-venue-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-venue-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-venue-3.jpg"
+   ],
+   "caption": "Five questions that save you a headache on the day. Save this for your next venue tour.\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
+  },
+  {
+   "slot": "2026-12-27 11:00",
+   "order": 2,
+   "id": "story-c-apps-3",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-apps-3.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-27 11:00",
+   "order": 3,
+   "id": "story-rv-sergiu-1",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/rv-sergiu-1.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-27 13:00",
+   "order": 1,
+   "id": "sounds",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/sounds.mp4"
+   ],
+   "caption": "🔊 Sound on. Tap a box, a drummer shows up. Tap six, you've got a band. HERSKY Sounds: $19 CAD once, works on your phone.\n\n🎛️ Try them free: hersky.info/shop\n🌐 Everything HERSKY: hersky.info\n\n#djapps #djlife #musicproducer #beatmaking #hersky"
+  },
+  {
+   "slot": "2026-12-27 13:00",
+   "order": 2,
+   "id": "story-djdonts",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/djdonts.mp4"
+   ]
+  },
+  {
+   "slot": "2026-12-27 13:00",
+   "order": 3,
+   "id": "story-c-edm-1",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-edm-1.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-27 16:00",
+   "order": 1,
+   "id": "c-newdj",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-newdj-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-newdj-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-newdj-3.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-newdj-4.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-newdj-5.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-newdj-6.jpg"
+   ],
+   "caption": "New to DJing? Pick one of these and work on it this week. Which one's hardest for you?\n\n🎧 1-on-1 lessons from $350/month: beatmasterdj.ca/mentorship\n\n#djtips #learntodj #djlife #ottawadj #hersky"
+  },
+  {
+   "slot": "2026-12-27 16:00",
+   "order": 2,
+   "id": "story-c-edm-2",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-edm-2.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-27 16:00",
+   "order": 3,
+   "id": "story-planner",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/planner.mp4"
+   ]
+  },
+  {
+   "slot": "2026-12-27 19:00",
+   "order": 1,
+   "id": "onedj",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/onedj.mp4"
+   ],
+   "caption": "DJ, MC, lights, crowd reading, visuals, requests. One booking instead of six phone calls. Which one would you forget? 👇\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawaevents #ottawadj #eventplanner #djlife #hersky"
+  },
+  {
+   "slot": "2026-12-27 19:00",
+   "order": 2,
+   "id": "story-c-apps-4",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-apps-4.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-27 19:00",
+   "order": 3,
+   "id": "story-c-apps-5",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-apps-5.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-27 21:00",
+   "order": 1,
+   "id": "c-edm",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-edm-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-edm-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-edm-3.jpg"
+   ],
+   "caption": "Clubs, raves, festivals. Riddim, dubstep, house and open format. Packages from $1,695, flat fee.\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#riddim #dubstep #ottawaedm #ravelife #hersky"
+  },
+  {
+   "slot": "2026-12-27 21:00",
+   "order": 2,
+   "id": "story-floorkill",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/floorkill.mp4"
+   ]
+  },
+  {
+   "slot": "2026-12-27 21:00",
+   "order": 3,
+   "id": "story-vjapp",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/vjapp.mp4"
+   ]
+  },
+  {
+   "slot": "2026-12-28 09:00",
+   "order": 1,
+   "id": "sites",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/sites.mp4"
+   ],
+   "caption": "DJ on Saturday. Building your website on Monday. Sites from $1,440, and the first 30-minute call is free.\n\n🌐 hersky.info/web-design\n\n#ottawabusiness #webdesign #smallbusinessottawa #gatineau #hersky"
+  },
+  {
+   "slot": "2026-12-28 09:00",
+   "order": 2,
+   "id": "story-sounds",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/sounds.mp4"
+   ]
+  },
+  {
+   "slot": "2026-12-28 09:00",
+   "order": 3,
+   "id": "story-c-web-1",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-web-1.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-28 11:00",
+   "order": 1,
+   "id": "c-school",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-school-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-school-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-school-3.jpg"
+   ],
+   "caption": "Student council, this one's for you. School dances from $1,356, flat fee, age-appropriate music.\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#prom #ottawaschools #schooldance #ottawadj #hersky"
+  },
+  {
+   "slot": "2026-12-28 11:00",
+   "order": 2,
+   "id": "story-c-web-2",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-web-2.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-28 11:00",
+   "order": 3,
+   "id": "story-c-web-3",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-web-3.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-28 13:00",
+   "order": 1,
+   "id": "c-corp",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-corp-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-corp-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-corp-3.jpg"
+   ],
+   "caption": "Tag whoever plans your staff party. Corporate from $2,034, flat fee.\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawaevents #ottawadj #eventplanner #djlife #hersky"
+  },
+  {
+   "slot": "2026-12-28 13:00",
+   "order": 2,
+   "id": "story-corp",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/corp.mp4"
+   ]
+  },
+  {
+   "slot": "2026-12-28 13:00",
+   "order": 3,
+   "id": "story-c-private-1",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-private-1.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-28 16:00",
+   "order": 1,
+   "id": "rack",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/rack.mp4"
+   ],
+   "caption": "🔊 Sound on. This slime is a bass patch. HERSKY Rack: 304 sound machines, $29 CAD once. Grimjaw, the purple one, is free to play.\n\n🎛️ Try them free: hersky.info/shop\n🌐 Everything HERSKY: hersky.info\n\n#riddim #dubstep #sounddesign #musicproducer #hersky"
+  },
+  {
+   "slot": "2026-12-28 16:00",
+   "order": 2,
+   "id": "story-c-private-2",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-private-2.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-28 16:00",
+   "order": 3,
+   "id": "story-c-school-1",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-school-1.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-28 19:00",
+   "order": 1,
+   "id": "c-private",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-private-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-private-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-private-3.jpg"
+   ],
+   "caption": "30th, 40th, 50th, just because. Private parties from $1,695, flat fee.\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawaevents #ottawadj #eventplanner #djlife #hersky"
+  },
+  {
+   "slot": "2026-12-28 19:00",
+   "order": 2,
+   "id": "story-learn",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/learn.mp4"
+   ]
+  },
+  {
+   "slot": "2026-12-28 19:00",
+   "order": 3,
+   "id": "story-c-all-3",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-all-3.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-28 21:00",
+   "order": 1,
+   "id": "c-gigbag",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-gigbag-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-gigbag-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-gigbag-3.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-gigbag-4.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-gigbag-5.jpg"
+   ],
+   "caption": "DJs: which of these three is your problem right now? 👇\n\n🎛️ Try them free: hersky.info/shop\n🌐 Everything HERSKY: hersky.info\n\n#djapps #djlife #musicproducer #beatmaking #hersky"
+  },
+  {
+   "slot": "2026-12-28 21:00",
+   "order": 2,
+   "id": "story-rv-joseph-1",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/rv-joseph-1.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-28 21:00",
+   "order": 3,
+   "id": "story-onedj",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/onedj.mp4"
+   ]
+  },
+  {
+   "slot": "2026-12-29 09:00",
+   "order": 1,
+   "id": "day",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/day.mp4"
+   ],
+   "caption": "One DJ from the ceremony to the last song. Premium: 8 hours, $3,955 flat. Which part of the day are you most nervous about?\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
+  },
+  {
+   "slot": "2026-12-29 09:00",
+   "order": 2,
+   "id": "story-sites",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/sites.mp4"
+   ]
+  },
+  {
+   "slot": "2026-12-29 09:00",
+   "order": 3,
+   "id": "story-p-first15-1",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/p-first15-1.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-29 11:00",
+   "order": 1,
+   "id": "c-bilingual",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-bilingual-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-bilingual-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-bilingual-3.jpg"
+   ],
+   "caption": "Bilingue? Nous aussi. English and French MC for Ottawa and Gatineau weddings.\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#mariagegatineau #gatineauwedding #ottawawedding #weddingdj #hersky"
+  },
+  {
+   "slot": "2026-12-29 11:00",
+   "order": 2,
+   "id": "story-c-venue-2",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-venue-2.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-29 11:00",
+   "order": 3,
+   "id": "story-visuals",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/visuals.mp4"
+   ]
+  },
+  {
+   "slot": "2026-12-29 13:00",
+   "order": 1,
+   "id": "c-songqueue",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-songqueue-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-songqueue-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-songqueue-3.jpg"
+   ],
+   "caption": "HERSKY SongQueue: guests scan, send a song, and we see it live in the booth. No yelling needed.\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
+  },
+  {
+   "slot": "2026-12-29 13:00",
+   "order": 2,
+   "id": "story-c-gigbag-2",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-gigbag-2.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-29 13:00",
+   "order": 3,
+   "id": "story-c-gigbag-3",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-gigbag-3.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-29 16:00",
+   "order": 1,
+   "id": "pass",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/pass.mp4"
+   ],
+   "caption": "Buy all three for $117.99, or get every HERSKY app for $9 CAD a month. Renews monthly, cancel any time. Which way would you go?\n\n🎛️ Try them free: hersky.info/shop\n🌐 Everything HERSKY: hersky.info\n\n#djapps #djlife #musicproducer #beatmaking #hersky"
+  },
+  {
+   "slot": "2026-12-29 16:00",
+   "order": 2,
+   "id": "story-small",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/small.mp4"
+   ]
+  },
+  {
+   "slot": "2026-12-29 16:00",
+   "order": 3,
+   "id": "story-c-gigbag-4",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-gigbag-4.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-29 19:00",
+   "order": 1,
+   "id": "p-first15",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/p-first15-1.jpg"
+   ],
+   "caption": "Code FIRST15 is almost done. 15% off a first booking, and your deposit has to be in by December 31, 2026. One code per booking, applied to the package price.\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
+  },
+  {
+   "slot": "2026-12-29 19:00",
+   "order": 2,
+   "id": "story-c-all-4",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-all-4.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-29 19:00",
+   "order": 3,
+   "id": "story-rack",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/rack.mp4"
+   ]
+  },
+  {
+   "slot": "2026-12-29 21:00",
+   "order": 1,
+   "id": "c-mentor",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-mentor-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-mentor-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-mentor-3.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-mentor-4.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-mentor-5.jpg"
+   ],
+   "caption": "Three monthly tracks, one teacher: a working DJ.\n\nHobbyist $400/month · Performer $375/month · Pro $350/month\nOttawa or online.\n\n🎧 beatmasterdj.ca/mentorship\n\n#djtips #learntodj #djlife #ottawadj #hersky"
+  },
+  {
+   "slot": "2026-12-29 21:00",
+   "order": 2,
+   "id": "story-c-school-2",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-school-2.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-29 21:00",
+   "order": 3,
    "id": "story-p-return20-1",
    "type": "story",
    "media": [
