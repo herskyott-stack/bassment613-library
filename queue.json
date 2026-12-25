@@ -3,14 +3,75 @@
  "timezone": "America/Toronto",
  "items": [
   {
-   "slot": "2026-12-26 09:00",
+   "slot": "2026-12-25 19:00",
    "order": 1,
-   "id": "bases",
-   "type": "reel",
+   "id": "c-addons",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-addons-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-addons-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-addons-3.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-addons-4.jpg"
+   ],
+   "caption": "The add-on menu, with prices. Which one would your guests lose it over? ✨\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
+  },
+  {
+   "slot": "2026-12-25 19:00",
+   "order": 2,
+   "id": "story-bases",
+   "type": "story",
    "media": [
     "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/bases.mp4"
+   ]
+  },
+  {
+   "slot": "2026-12-25 19:00",
+   "order": 3,
+   "id": "story-first15",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/first15.mp4"
+   ]
+  },
+  {
+   "slot": "2026-12-25 21:00",
+   "order": 1,
+   "id": "rv-sydney",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/rv-sydney-1.jpg"
    ],
-   "caption": "Music, mic, lights, visuals. Got all your bases covered? ⚾ One DJ, one flat fee. Wedding packages from $2,034 (live visuals come with Premium and Ultimate).\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
+   "caption": "DJ or Spotify playlist? Sydney tried to answer that one for us 👇 Weddings from $2,034, flat fee.\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
+  },
+  {
+   "slot": "2026-12-25 21:00",
+   "order": 2,
+   "id": "story-c-apps-1",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-apps-1.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-25 21:00",
+   "order": 3,
+   "id": "story-c-gigbag-1",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-gigbag-1.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-26 09:00",
+   "order": 1,
+   "id": "c-vj",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-vj-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-vj-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-vj-3.jpg"
+   ],
+   "caption": "Your names or logo, moving to the music. The HERSKY VJ visuals are included in Premium ($3,955) and Ultimate ($5,650).\n\nTry the app: hersky.info/vj\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
   },
   {
    "slot": "2026-12-26 09:00",
@@ -197,10 +258,10 @@
   {
    "slot": "2026-12-27 09:00",
    "order": 2,
-   "id": "story-bases",
+   "id": "story-requests",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/bases.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/requests.mp4"
    ]
   },
   {
