@@ -15,11 +15,11 @@ def pose(pg,y):pg.evaluate("y=>new Promise(r=>{V.v.spin=0;V.v.vel=0;V.v.yaw=V.v.
 def label(k,top,bot,fs):
   g,d,p=info(k);return f'<div style="position:absolute;left:0;right:0;bottom:0;height:{bot+520}px;background:linear-gradient(#0000,#07070a 64%)"></div><div style="position:absolute;left:64px;right:64px;bottom:{bot}px"><div style="font-size:{fs}px;line-height:1.05;text-transform:uppercase">{d}</div><div class=s style="font-size:44px;margin:14px 0 18px">{g}</div><div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:80px;line-height:1">US${p:.2f}</span><span class=s style="font-size:42px">hersky.info/merch</span></div></div>'
 def reel(b,name,k,seed):
-  D=9;f=24;pg=load(b,k,1080,1920,label(k,230,330,150));beat(f'out/{name}.wav',D,seed=seed)
+  D=8;f=20;pg=load(b,k,720,1280,'<style>#ov{zoom:.6667}</style>'+label(k,230,330,150));beat(f'out/{name}.wav',D,seed=seed)
   p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','image2pipe','-framerate',str(f),'-c:v','mjpeg','-i','-','-i',f'out/{name}.wav','-vf','format=yuv420p','-c:v','libx264','-preset','veryfast','-crf','21','-r','30','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',f'out/{name}.mp4'],stdin=subprocess.PIPE)
   for i in range(D*f):
     u=i/(D*f);pose(pg,-.5+2*math.pi*(u+.05*math.sin(4*math.pi*u)));p.stdin.write(pg.screenshot(type='jpeg',quality=90))
-  p.stdin.close();p.wait();pose(pg,-.35);pg.screenshot(path=f'out/{name}.jpg',type='jpeg',quality=88);pg.close();print(name,os.path.getsize(f'out/{name}.mp4')//1000)
+  p.stdin.close();p.wait();pg.close();print(name,os.path.getsize(f'out/{name}.mp4')//1000)
 def car(b,name,ks,title):
   for i,k in enumerate(ks):
     h=label(k,90,64,104)+'<style>:root{--cut:190px}body{background:#000}</style>'+(f'<div class="t s" style="top:44px;font-size:42px">{title}</div>' if i==0 else '')
