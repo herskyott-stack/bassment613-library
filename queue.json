@@ -64,14 +64,12 @@
   {
    "slot": "2026-12-26 09:00",
    "order": 1,
-   "id": "c-vj",
-   "type": "carousel",
+   "id": "onedj",
+   "type": "reel",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-vj-1.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-vj-2.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-vj-3.jpg"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/onedj.mp4"
    ],
-   "caption": "Your names or logo, moving to the music. The HERSKY VJ visuals are included in Premium ($3,955) and Ultimate ($5,650).\n\nTry the app: hersky.info/vj\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
+   "caption": "DJ, MC, lights, crowd reading, visuals, requests. One booking instead of six phone calls. Which one would you forget? 👇\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawaevents #ottawadj #eventplanner #djlife #hersky"
   },
   {
    "slot": "2026-12-26 09:00",
@@ -367,12 +365,14 @@
   {
    "slot": "2026-12-27 19:00",
    "order": 1,
-   "id": "onedj",
-   "type": "reel",
+   "id": "c-vj",
+   "type": "carousel",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/onedj.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-vj-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-vj-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/img/c-vj-3.jpg"
    ],
-   "caption": "DJ, MC, lights, crowd reading, visuals, requests. One booking instead of six phone calls. Which one would you forget? 👇\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawaevents #ottawadj #eventplanner #djlife #hersky"
+   "caption": "Your names or logo, moving to the music. The HERSKY VJ visuals are included in Premium ($3,955) and Ultimate ($5,650).\n\nTry the app: hersky.info/vj\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
   },
   {
    "slot": "2026-12-27 19:00",
