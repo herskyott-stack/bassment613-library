@@ -152,7 +152,7 @@
    ]
   },
   {
-   "slot": "2026-12-26 16:00",
+   "slot": "2026-12-26 15:00",
    "order": 1,
    "id": "deep-pl1",
    "type": "reel",
@@ -162,25 +162,35 @@
    "caption": "Names, date, first dance, notes for your DJ. The Vibe Planner saves as you go and is free for every couple who books us. What is your first dance song?\n\n🌐 beatmasterdj.ca\n✉️ Inquiries: hersky.ott@gmail.com\n\n#ottawawedding #gatineauwedding #weddingplanning #weddingdj #hersky"
   },
   {
+   "slot": "2026-12-26 15:00",
+   "order": 2,
+   "id": "story-p-return20-1",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/p-return20-1.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-26 16:00",
+   "order": 1,
+   "id": "deep-vj1",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-vj1.mp4"
+   ],
+   "caption": "A whole light show that runs in Chrome and moves with the music. HERSKY VJ is $69.99 CAD, one time, and the 15-minute demo is free. What would you put it behind?\n\n🌐 hersky.info/vj\n✉️ Inquiries: hersky.ott@gmail.com\n\n#vj #livevisuals #djlife #lightshow #hersky"
+  },
+  {
    "slot": "2026-12-26 16:00",
    "order": 2,
-   "id": "story-rv-jordan-1",
+   "id": "story-deep-pl1",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/rv-jordan-1.jpg"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-pl1.mp4"
    ]
   },
   {
-   "slot": "2026-12-26 16:00",
-   "order": 3,
-   "id": "story-c-vj-1",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-vj-1.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-26 19:00",
+   "slot": "2026-12-26 17:00",
    "order": 1,
    "id": "c-firstdance",
    "type": "carousel",
@@ -194,53 +204,54 @@
    "caption": "Still picking your first dance? Start here. Tell us your song 👇\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
   },
   {
-   "slot": "2026-12-26 19:00",
+   "slot": "2026-12-26 17:00",
    "order": 2,
-   "id": "story-c-vj-2",
+   "id": "story-deep-vj1",
    "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-vj-2.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-26 19:00",
-   "order": 3,
-   "id": "story-deep-pl1",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-pl1.mp4"
-   ]
-  },
-  {
-   "slot": "2026-12-26 21:00",
-   "order": 1,
-   "id": "deep-vj1",
-   "type": "reel",
    "media": [
     "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-vj1.mp4"
+   ]
+  },
+  {
+   "slot": "2026-12-26 18:00",
+   "order": 1,
+   "id": "deep-rack1",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-rack1.mp4"
    ],
-   "caption": "A whole light show that runs in Chrome and moves with the music. HERSKY VJ is $69.99 CAD, one time, and the 15-minute demo is free. What would you put it behind?\n\n🌐 hersky.info/vj\n✉️ Inquiries: hersky.ott@gmail.com\n\n#vj #livevisuals #djlife #lightshow #hersky"
+   "caption": "🔊 Sound on. Eight creatures from HERSKY Rack, and the real sounds they make. $29 CAD, one time. Grimjaw and Kiln are free. Which one is your favourite?\n\n🌐 hersky.info/shop\n✉️ Inquiries: hersky.ott@gmail.com\n\n#sounddesign #dubstep #riddim #musicproducer #hersky"
   },
   {
-   "slot": "2026-12-26 21:00",
+   "slot": "2026-12-26 18:00",
    "order": 2,
-   "id": "story-classic",
+   "id": "story-rv-jordan-1",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/classic.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/rv-jordan-1.jpg"
    ]
   },
   {
-   "slot": "2026-12-26 21:00",
-   "order": 3,
-   "id": "story-p-return20-1",
+   "slot": "2026-12-26 19:00",
+   "order": 1,
+   "id": "deep-sq1",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-sq1.mp4"
+   ],
+   "caption": "Scan the code, pick a song, add your name. SongQueue sends it to the booth, with nothing to download. It is a working demo right now, so ask us about using it at your event.\n\n🌐 beatmasterdj.ca\n✉️ Inquiries: hersky.ott@gmail.com\n\n#weddingdj #ottawawedding #songrequest #djlife #hersky"
+  },
+  {
+   "slot": "2026-12-26 19:00",
+   "order": 2,
+   "id": "story-deep-rack1",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/p-return20-1.jpg"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-rack1.mp4"
    ]
   },
   {
-   "slot": "2026-12-27 09:00",
+   "slot": "2026-12-26 20:00",
    "order": 1,
    "id": "c-apps",
    "type": "carousel",
@@ -254,53 +265,54 @@
    "caption": "The HERSKY apps, with real prices (CAD). Buy once, or $9/month for all of them, renews monthly, cancel any time.\n\n🎛️ Try them free: hersky.info/shop\n🌐 Everything HERSKY: hersky.info\n\n#djapps #djlife #musicproducer #beatmaking #hersky"
   },
   {
-   "slot": "2026-12-27 09:00",
+   "slot": "2026-12-26 20:00",
    "order": 2,
-   "id": "story-requests",
+   "id": "story-deep-sq1",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/requests.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-sq1.mp4"
    ]
   },
   {
-   "slot": "2026-12-27 09:00",
-   "order": 3,
-   "id": "story-deep-vj1",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-vj1.mp4"
-   ]
-  },
-  {
-   "slot": "2026-12-27 11:00",
+   "slot": "2026-12-26 21:00",
    "order": 1,
-   "id": "deep-rack1",
+   "id": "deep-snd1",
    "type": "reel",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-rack1.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-snd1.mp4"
    ],
-   "caption": "🔊 Sound on. Eight creatures from HERSKY Rack, and the real sounds they make. $29 CAD, one time. Grimjaw and Kiln are free. Which one is your favourite?\n\n🌐 hersky.info/shop\n✉️ Inquiries: hersky.ott@gmail.com\n\n#sounddesign #dubstep #riddim #musicproducer #hersky"
+   "caption": "Kick, snare, bass, chords, lead. Done, and always in key. HERSKY Sounds is $19 CAD, one time, with a free 10-minute demo. Send this to someone who says they can't make music.\n\n🌐 hersky.info/shop\n✉️ Inquiries: hersky.ott@gmail.com\n\n#beatmaking #musicproducer #makebeats #musicapp #hersky"
   },
   {
-   "slot": "2026-12-27 11:00",
+   "slot": "2026-12-26 21:00",
    "order": 2,
-   "id": "story-c-apps-3",
+   "id": "story-c-vj-1",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-apps-3.jpg"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-vj-1.jpg"
    ]
   },
   {
-   "slot": "2026-12-27 11:00",
-   "order": 3,
-   "id": "story-rv-sergiu-1",
+   "slot": "2026-12-27 09:00",
+   "order": 1,
+   "id": "deep-gm1",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-gm1.mp4"
+   ],
+   "caption": "Sled, sail, run, shoot, deliver, smash. 320 free games on our site, and nothing to install. What are you playing first?\n\n🌐 hersky.info\n✉️ Inquiries: hersky.ott@gmail.com\n\n#browsergames #indiegames #gamenight #freegames #hersky"
+  },
+  {
+   "slot": "2026-12-27 09:00",
+   "order": 2,
+   "id": "story-deep-snd1",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/rv-sergiu-1.jpg"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-snd1.mp4"
    ]
   },
   {
-   "slot": "2026-12-27 13:00",
+   "slot": "2026-12-27 10:00",
    "order": 1,
    "id": "c-venue",
    "type": "carousel",
@@ -312,53 +324,54 @@
    "caption": "Five questions that save you a headache on the day. Save this for your next venue tour.\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
   },
   {
-   "slot": "2026-12-27 13:00",
+   "slot": "2026-12-27 10:00",
    "order": 2,
-   "id": "story-djdonts",
+   "id": "story-deep-gm1",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/djdonts.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-gm1.mp4"
    ]
   },
   {
-   "slot": "2026-12-27 13:00",
-   "order": 3,
-   "id": "story-deep-rack1",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-rack1.mp4"
-   ]
-  },
-  {
-   "slot": "2026-12-27 16:00",
+   "slot": "2026-12-27 11:00",
    "order": 1,
-   "id": "deep-sq1",
+   "id": "deep-air1",
    "type": "reel",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-sq1.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-air1.mp4"
    ],
-   "caption": "Scan the code, pick a song, add your name. SongQueue sends it to the booth, with nothing to download. It is a working demo right now, so ask us about using it at your event.\n\n🌐 beatmasterdj.ca\n✉️ Inquiries: hersky.ott@gmail.com\n\n#weddingdj #ottawawedding #songrequest #djlife #hersky"
+   "caption": "🔊 Sound on. Pinch the air to make a string, swipe to play it. Air Strings is free and runs in your browser.\n\n🌐 hersky.info\n✉️ Inquiries: hersky.ott@gmail.com\n\n#musictech #airharp #newinstrument #musicproducer #hersky"
   },
   {
-   "slot": "2026-12-27 16:00",
+   "slot": "2026-12-27 11:00",
    "order": 2,
-   "id": "story-c-edm-2",
+   "id": "story-c-vj-2",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-edm-2.jpg"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-vj-2.jpg"
    ]
   },
   {
-   "slot": "2026-12-27 16:00",
-   "order": 3,
-   "id": "story-planner",
+   "slot": "2026-12-27 12:00",
+   "order": 1,
+   "id": "deep-vj2",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-vj2.mp4"
+   ],
+   "caption": "Save this before your next wedding gig. Auto VJ every 2 bars, strobe off, reactivity low, blackout for speeches, and Panic if things go sideways. Rather have it done for you? Live visuals come with our Premium and Ultimate packages.\n\n🌐 hersky.info/vj\n✉️ Inquiries: hersky.ott@gmail.com\n\n#vj #livevisuals #djlife #lightshow #hersky"
+  },
+  {
+   "slot": "2026-12-27 12:00",
+   "order": 2,
+   "id": "story-deep-air1",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/planner.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-air1.mp4"
    ]
   },
   {
-   "slot": "2026-12-27 19:00",
+   "slot": "2026-12-27 13:00",
    "order": 1,
    "id": "c-newdj",
    "type": "carousel",
@@ -373,53 +386,54 @@
    "caption": "New to DJing? Pick one of these and work on it this week. Which one's hardest for you?\n\n🎧 1-on-1 lessons from $350/month: beatmasterdj.ca/mentorship\n\n#djtips #learntodj #djlife #ottawadj #hersky"
   },
   {
-   "slot": "2026-12-27 19:00",
+   "slot": "2026-12-27 13:00",
    "order": 2,
-   "id": "story-c-apps-4",
+   "id": "story-deep-vj2",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-apps-4.jpg"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-vj2.mp4"
    ]
   },
   {
-   "slot": "2026-12-27 19:00",
-   "order": 3,
-   "id": "story-deep-sq1",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-sq1.mp4"
-   ]
-  },
-  {
-   "slot": "2026-12-27 21:00",
+   "slot": "2026-12-27 14:00",
    "order": 1,
-   "id": "deep-snd1",
+   "id": "deep-pl2",
    "type": "reel",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-snd1.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-pl2.mp4"
    ],
-   "caption": "Kick, snare, bass, chords, lead. Done, and always in key. HERSKY Sounds is $19 CAD, one time, with a free 10-minute demo. Send this to someone who says they can't make music.\n\n🌐 hersky.info/shop\n✉️ Inquiries: hersky.ott@gmail.com\n\n#beatmaking #musicproducer #makebeats #musicapp #hersky"
+   "caption": "Signing the registry. Cutting the cake. The last dance. The Vibe Planner asks about each one so you don't have to remember. Free for our couples. Which one did you forget?\n\n🌐 beatmasterdj.ca\n✉️ Inquiries: hersky.ott@gmail.com\n\n#ottawawedding #gatineauwedding #weddingplanning #weddingdj #hersky"
   },
   {
-   "slot": "2026-12-27 21:00",
+   "slot": "2026-12-27 14:00",
    "order": 2,
-   "id": "story-floorkill",
+   "id": "story-classic",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/floorkill.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/classic.mp4"
    ]
   },
   {
-   "slot": "2026-12-27 21:00",
-   "order": 3,
-   "id": "story-vjapp",
+   "slot": "2026-12-27 15:00",
+   "order": 1,
+   "id": "deep-rack2",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-rack2.mp4"
+   ],
+   "caption": "Pull the slots, smash a drum kit, launch the riser, save the stems. That is a drop, made in a browser. HERSKY Rack is $29 CAD, one time.\n\n🌐 hersky.info/shop\n✉️ Inquiries: hersky.ott@gmail.com\n\n#sounddesign #dubstep #riddim #musicproducer #hersky"
+  },
+  {
+   "slot": "2026-12-27 15:00",
+   "order": 2,
+   "id": "story-deep-pl2",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/vjapp.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-pl2.mp4"
    ]
   },
   {
-   "slot": "2026-12-28 09:00",
+   "slot": "2026-12-27 16:00",
    "order": 1,
    "id": "c-vj",
    "type": "carousel",
@@ -431,53 +445,54 @@
    "caption": "Your names or logo, moving to the music. The HERSKY VJ visuals are included in Premium ($3,955) and Ultimate ($5,650).\n\nTry the app: hersky.info/vj\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
   },
   {
-   "slot": "2026-12-28 09:00",
+   "slot": "2026-12-27 16:00",
    "order": 2,
-   "id": "story-sounds",
+   "id": "story-deep-rack2",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/sounds.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-rack2.mp4"
    ]
   },
   {
-   "slot": "2026-12-28 09:00",
-   "order": 3,
-   "id": "story-deep-snd1",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-snd1.mp4"
-   ]
-  },
-  {
-   "slot": "2026-12-28 11:00",
+   "slot": "2026-12-27 17:00",
    "order": 1,
-   "id": "deep-gm1",
+   "id": "deep-sq2",
    "type": "reel",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-gm1.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-sq2.mp4"
    ],
-   "caption": "Sled, sail, run, shoot, deliver, smash. 320 free games on our site, and nothing to install. What are you playing first?\n\n🌐 hersky.info\n✉️ Inquiries: hersky.ott@gmail.com\n\n#browsergames #indiegames #gamenight #freegames #hersky"
+   "caption": "DJs, you still make the call. Every request shows up with a name, then you accept it or deny it. The couple's do-not-play list stays in view. SongQueue is a working demo. Email us for a walkthrough.\n\n🌐 beatmasterdj.ca\n✉️ Inquiries: hersky.ott@gmail.com\n\n#weddingdj #ottawawedding #songrequest #djlife #hersky"
   },
   {
-   "slot": "2026-12-28 11:00",
+   "slot": "2026-12-27 17:00",
    "order": 2,
-   "id": "story-c-web-2",
+   "id": "story-p-first15-1",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-web-2.jpg"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/p-first15-1.jpg"
    ]
   },
   {
-   "slot": "2026-12-28 11:00",
-   "order": 3,
-   "id": "story-c-web-3",
+   "slot": "2026-12-27 18:00",
+   "order": 1,
+   "id": "deep-snd2",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-snd2.mp4"
+   ],
+   "caption": "🔊 Sound on. Riddim, trap, house, boom bap, drill, garage, lo-fi, drum and bass. Every loop came out of HERSKY Sounds. $19 CAD, one time. Pick your number, 1 to 8.\n\n🌐 hersky.info/shop\n✉️ Inquiries: hersky.ott@gmail.com\n\n#beatmaking #musicproducer #makebeats #musicapp #hersky"
+  },
+  {
+   "slot": "2026-12-27 18:00",
+   "order": 2,
+   "id": "story-deep-sq2",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-web-3.jpg"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-sq2.mp4"
    ]
   },
   {
-   "slot": "2026-12-28 13:00",
+   "slot": "2026-12-27 19:00",
    "order": 1,
    "id": "c-edm",
    "type": "carousel",
@@ -489,53 +504,54 @@
    "caption": "Clubs, raves, festivals. Riddim, dubstep, house and open format. Packages from $1,695, flat fee.\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#riddim #dubstep #ottawaedm #ravelife #hersky"
   },
   {
-   "slot": "2026-12-28 13:00",
+   "slot": "2026-12-27 19:00",
    "order": 2,
-   "id": "story-corp",
+   "id": "story-deep-snd2",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/corp.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-snd2.mp4"
    ]
   },
   {
-   "slot": "2026-12-28 13:00",
-   "order": 3,
-   "id": "story-deep-gm1",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-gm1.mp4"
-   ]
-  },
-  {
-   "slot": "2026-12-28 16:00",
+   "slot": "2026-12-27 20:00",
    "order": 1,
-   "id": "deep-air1",
+   "id": "deep-gm2",
    "type": "reel",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-air1.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-gm2.mp4"
    ],
-   "caption": "🔊 Sound on. Pinch the air to make a string, swipe to play it. Air Strings is free and runs in your browser.\n\n🌐 hersky.info\n✉️ Inquiries: hersky.ott@gmail.com\n\n#musictech #airharp #newinstrument #musicproducer #hersky"
+   "caption": "50 of our free games play phone to phone. Host a room, share the 4-letter code, and up to 8 people are in. Tag who you are beating.\n\n🌐 hersky.info\n✉️ Inquiries: hersky.ott@gmail.com\n\n#browsergames #indiegames #gamenight #freegames #hersky"
   },
   {
-   "slot": "2026-12-28 16:00",
+   "slot": "2026-12-27 20:00",
    "order": 2,
-   "id": "story-c-private-2",
+   "id": "story-p-return20-1",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-private-2.jpg"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/p-return20-1.jpg"
    ]
   },
   {
-   "slot": "2026-12-28 16:00",
-   "order": 3,
-   "id": "story-c-school-1",
+   "slot": "2026-12-27 21:00",
+   "order": 1,
+   "id": "deep-air2",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-air2.mp4"
+   ],
+   "caption": "Pinch, swipe, glide. That is the whole lesson. No camera? Touch works too, and the camera picture never leaves your device. Air Strings is free.\n\n🌐 hersky.info\n✉️ Inquiries: hersky.ott@gmail.com\n\n#musictech #airharp #newinstrument #musicproducer #hersky"
+  },
+  {
+   "slot": "2026-12-27 21:00",
+   "order": 2,
+   "id": "story-deep-gm2",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-school-1.jpg"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-gm2.mp4"
    ]
   },
   {
-   "slot": "2026-12-28 19:00",
+   "slot": "2026-12-28 09:00",
    "order": 1,
    "id": "sites",
    "type": "reel",
@@ -545,53 +561,54 @@
    "caption": "DJ on Saturday. Building your website on Monday. Sites from $1,440, and the first 30-minute call is free.\n\n🌐 hersky.info/web-design\n\n#ottawabusiness #webdesign #smallbusinessottawa #gatineau #hersky"
   },
   {
-   "slot": "2026-12-28 19:00",
+   "slot": "2026-12-28 09:00",
    "order": 2,
-   "id": "story-learn",
+   "id": "story-deep-air2",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/learn.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-air2.mp4"
    ]
   },
   {
-   "slot": "2026-12-28 19:00",
-   "order": 3,
-   "id": "story-deep-air1",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-air1.mp4"
-   ]
-  },
-  {
-   "slot": "2026-12-28 21:00",
+   "slot": "2026-12-28 10:00",
    "order": 1,
-   "id": "deep-vj2",
+   "id": "deep-vj3",
    "type": "reel",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-vj2.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-vj3.mp4"
    ],
-   "caption": "Save this before your next wedding gig. Auto VJ every 2 bars, strobe off, reactivity low, blackout for speeches, and Panic if things go sideways. Rather have it done for you? Live visuals come with our Premium and Ultimate packages.\n\n🌐 hersky.info/vj\n✉️ Inquiries: hersky.ott@gmail.com\n\n#vj #livevisuals #djlife #lightshow #hersky"
+   "caption": "Offline? Phone remote? Lights? Strobe? Here are the answers for HERSKY VJ. $69.99 CAD, one time, with a free 15-minute demo. Ask your question below.\n\n🌐 hersky.info/vj\n✉️ Inquiries: hersky.ott@gmail.com\n\n#vj #livevisuals #djlife #lightshow #hersky"
   },
   {
-   "slot": "2026-12-28 21:00",
+   "slot": "2026-12-28 10:00",
    "order": 2,
-   "id": "story-rv-joseph-1",
+   "id": "story-requests",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/rv-joseph-1.jpg"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/requests.mp4"
    ]
   },
   {
-   "slot": "2026-12-28 21:00",
-   "order": 3,
-   "id": "story-onedj",
+   "slot": "2026-12-28 11:00",
+   "order": 1,
+   "id": "deep-pl3",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-pl3.mp4"
+   ],
+   "caption": "What must play, what must never play, and how the night should run. Tell us all three in the Vibe Planner, free for our couples. What is on your never-play list?\n\n🌐 beatmasterdj.ca\n✉️ Inquiries: hersky.ott@gmail.com\n\n#ottawawedding #gatineauwedding #weddingplanning #weddingdj #hersky"
+  },
+  {
+   "slot": "2026-12-28 11:00",
+   "order": 2,
+   "id": "story-deep-vj3",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/onedj.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-vj3.mp4"
    ]
   },
   {
-   "slot": "2026-12-29 09:00",
+   "slot": "2026-12-28 12:00",
    "order": 1,
    "id": "c-school",
    "type": "carousel",
@@ -603,53 +620,54 @@
    "caption": "Student council, this one's for you. School dances from $1,356, flat fee, age-appropriate music.\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#prom #ottawaschools #schooldance #ottawadj #hersky"
   },
   {
-   "slot": "2026-12-29 09:00",
+   "slot": "2026-12-28 12:00",
    "order": 2,
-   "id": "story-deep-vj2",
+   "id": "story-deep-pl3",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-vj2.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-pl3.mp4"
    ]
   },
   {
-   "slot": "2026-12-29 09:00",
-   "order": 3,
-   "id": "story-p-first15-1",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/p-first15-1.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-29 11:00",
+   "slot": "2026-12-28 13:00",
    "order": 1,
-   "id": "deep-pl2",
+   "id": "deep-rack3",
    "type": "reel",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-pl2.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-rack3.mp4"
    ],
-   "caption": "Signing the registry. Cutting the cake. The last dance. The Vibe Planner asks about each one so you don't have to remember. Free for our couples. Which one did you forget?\n\n🌐 beatmasterdj.ca\n✉️ Inquiries: hersky.ott@gmail.com\n\n#ottawawedding #gatineauwedding #weddingplanning #weddingdj #hersky"
+   "caption": "304 machines, 50 ways to form a sound and 80 ways to wreck it. What you make is yours, saved as WAV. HERSKY Rack is $29 CAD, one time. Two instruments are free with no time limit.\n\n🌐 hersky.info/shop\n✉️ Inquiries: hersky.ott@gmail.com\n\n#sounddesign #dubstep #riddim #musicproducer #hersky"
   },
   {
-   "slot": "2026-12-29 11:00",
+   "slot": "2026-12-28 13:00",
    "order": 2,
-   "id": "story-c-venue-2",
+   "id": "story-c-apps-3",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-venue-2.jpg"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-apps-3.jpg"
    ]
   },
   {
-   "slot": "2026-12-29 11:00",
-   "order": 3,
-   "id": "story-visuals",
+   "slot": "2026-12-28 14:00",
+   "order": 1,
+   "id": "deep-sq3",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-sq3.mp4"
+   ],
+   "caption": "Gold, neon, blush or classic, with your names on it. Table tents, cards or a full poster, all from SongQueue's QR Studio. It is a working demo, so ask for it with your booking.\n\n🌐 beatmasterdj.ca\n✉️ Inquiries: hersky.ott@gmail.com\n\n#weddingdj #ottawawedding #songrequest #djlife #hersky"
+  },
+  {
+   "slot": "2026-12-28 14:00",
+   "order": 2,
+   "id": "story-deep-rack3",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/visuals.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-rack3.mp4"
    ]
   },
   {
-   "slot": "2026-12-29 13:00",
+   "slot": "2026-12-28 15:00",
    "order": 1,
    "id": "c-corp",
    "type": "carousel",
@@ -661,53 +679,54 @@
    "caption": "Tag whoever plans your staff party. Corporate from $2,034, flat fee.\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawaevents #ottawadj #eventplanner #djlife #hersky"
   },
   {
-   "slot": "2026-12-29 13:00",
+   "slot": "2026-12-28 15:00",
    "order": 2,
-   "id": "story-c-gigbag-2",
+   "id": "story-deep-sq3",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-gigbag-2.jpg"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-sq3.mp4"
    ]
   },
   {
-   "slot": "2026-12-29 13:00",
-   "order": 3,
-   "id": "story-deep-pl2",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-pl2.mp4"
-   ]
-  },
-  {
-   "slot": "2026-12-29 16:00",
+   "slot": "2026-12-28 16:00",
    "order": 1,
-   "id": "deep-rack2",
+   "id": "deep-snd3",
    "type": "reel",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-rack2.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-snd3.mp4"
    ],
-   "caption": "Pull the slots, smash a drum kit, launch the riser, save the stems. That is a drop, made in a browser. HERSKY Rack is $29 CAD, one time.\n\n🌐 hersky.info/shop\n✉️ Inquiries: hersky.ott@gmail.com\n\n#sounddesign #dubstep #riddim #musicproducer #hersky"
+   "caption": "Crew, Steps, Jam, Orbit, Bounce, Draw. Six ways to make a beat in HERSKY Sounds. $19 CAD, one time, free 10-minute demo. Which one would you try first?\n\n🌐 hersky.info/shop\n✉️ Inquiries: hersky.ott@gmail.com\n\n#beatmaking #musicproducer #makebeats #musicapp #hersky"
   },
   {
-   "slot": "2026-12-29 16:00",
+   "slot": "2026-12-28 16:00",
    "order": 2,
-   "id": "story-small",
+   "id": "story-rv-sergiu-1",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/small.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/rv-sergiu-1.jpg"
    ]
   },
   {
-   "slot": "2026-12-29 16:00",
-   "order": 3,
-   "id": "story-c-gigbag-4",
+   "slot": "2026-12-28 17:00",
+   "order": 1,
+   "id": "deep-gm3",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-gm3.mp4"
+   ],
+   "caption": "Ship battles, a giant skeleton and an avalanche, all running in a web page. Free, no download. Guess how many games are on our site.\n\n🌐 hersky.info\n✉️ Inquiries: hersky.ott@gmail.com\n\n#browsergames #indiegames #gamenight #freegames #hersky"
+  },
+  {
+   "slot": "2026-12-28 17:00",
+   "order": 2,
+   "id": "story-deep-snd3",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-gigbag-4.jpg"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-snd3.mp4"
    ]
   },
   {
-   "slot": "2026-12-29 19:00",
+   "slot": "2026-12-28 18:00",
    "order": 1,
    "id": "p-first15",
    "type": "image",
@@ -717,53 +736,35 @@
    "caption": "Code FIRST15 is almost done. 15% off a first booking, and your deposit has to be in by December 31, 2026. One code per booking, applied to the package price.\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
   },
   {
-   "slot": "2026-12-29 19:00",
+   "slot": "2026-12-28 18:00",
    "order": 2,
-   "id": "story-c-all-4",
+   "id": "story-deep-gm3",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-all-4.jpg"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-gm3.mp4"
    ]
   },
   {
-   "slot": "2026-12-29 19:00",
-   "order": 3,
-   "id": "story-deep-rack2",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-rack2.mp4"
-   ]
-  },
-  {
-   "slot": "2026-12-29 21:00",
+   "slot": "2026-12-28 19:00",
    "order": 1,
-   "id": "deep-sq2",
+   "id": "deep-air3",
    "type": "reel",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-sq2.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-air3.mp4"
    ],
-   "caption": "DJs, you still make the call. Every request shows up with a name, then you accept it or deny it. The couple's do-not-play list stays in view. SongQueue is a working demo. Email us for a walkthrough.\n\n🌐 beatmasterdj.ca\n✉️ Inquiries: hersky.ott@gmail.com\n\n#weddingdj #ottawawedding #songrequest #djlife #hersky"
+   "caption": "Pick a key, shape the sound, send MIDI to your DAW, or save a WAV and a MIDI file. Air Strings is free. Producers, what would you layer it with?\n\n🌐 hersky.info\n✉️ Inquiries: hersky.ott@gmail.com\n\n#musictech #airharp #newinstrument #musicproducer #hersky"
   },
   {
-   "slot": "2026-12-29 21:00",
+   "slot": "2026-12-28 19:00",
    "order": 2,
-   "id": "story-c-school-2",
+   "id": "story-djdonts",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-school-2.jpg"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/djdonts.mp4"
    ]
   },
   {
-   "slot": "2026-12-29 21:00",
-   "order": 3,
-   "id": "story-p-return20-1",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/p-return20-1.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-30 09:00",
+   "slot": "2026-12-28 20:00",
    "order": 1,
    "id": "c-private",
    "type": "carousel",
@@ -775,53 +776,16 @@
    "caption": "30th, 40th, 50th, just because. Private parties from $1,695, flat fee.\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawaevents #ottawadj #eventplanner #djlife #hersky"
   },
   {
-   "slot": "2026-12-30 09:00",
+   "slot": "2026-12-28 20:00",
    "order": 2,
-   "id": "story-deep-sq2",
+   "id": "story-deep-air3",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-sq2.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-air3.mp4"
    ]
   },
   {
-   "slot": "2026-12-30 09:00",
-   "order": 3,
-   "id": "story-rv-ben-1",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/rv-ben-1.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-30 11:00",
-   "order": 1,
-   "id": "deep-snd2",
-   "type": "reel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-snd2.mp4"
-   ],
-   "caption": "🔊 Sound on. Riddim, trap, house, boom bap, drill, garage, lo-fi, drum and bass. Every loop came out of HERSKY Sounds. $19 CAD, one time. Pick your number, 1 to 8.\n\n🌐 hersky.info/shop\n✉️ Inquiries: hersky.ott@gmail.com\n\n#beatmaking #musicproducer #makebeats #musicapp #hersky"
-  },
-  {
-   "slot": "2026-12-30 11:00",
-   "order": 2,
-   "id": "story-c-apps-2",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-apps-2.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-30 11:00",
-   "order": 3,
-   "id": "story-c-edm-1",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-edm-1.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-30 13:00",
+   "slot": "2026-12-28 21:00",
    "order": 1,
    "id": "c-gigbag",
    "type": "carousel",
@@ -835,53 +799,16 @@
    "caption": "DJs: which of these three is your problem right now? 👇\n\n🎛️ Try them free: hersky.info/shop\n🌐 Everything HERSKY: hersky.info\n\n#djapps #djlife #musicproducer #beatmaking #hersky"
   },
   {
-   "slot": "2026-12-30 13:00",
+   "slot": "2026-12-28 21:00",
    "order": 2,
-   "id": "story-deep-snd2",
+   "id": "story-c-edm-2",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-snd2.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-edm-2.jpg"
    ]
   },
   {
-   "slot": "2026-12-30 13:00",
-   "order": 3,
-   "id": "story-c-apps-5",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-apps-5.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-30 16:00",
-   "order": 1,
-   "id": "deep-gm2",
-   "type": "reel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-gm2.mp4"
-   ],
-   "caption": "50 of our free games play phone to phone. Host a room, share the 4-letter code, and up to 8 people are in. Tag who you are beating.\n\n🌐 hersky.info\n✉️ Inquiries: hersky.ott@gmail.com\n\n#browsergames #indiegames #gamenight #freegames #hersky"
-  },
-  {
-   "slot": "2026-12-30 16:00",
-   "order": 2,
-   "id": "story-c-web-1",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-web-1.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-30 16:00",
-   "order": 3,
-   "id": "story-c-private-1",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-private-1.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-30 19:00",
+   "slot": "2026-12-29 09:00",
    "order": 1,
    "id": "day",
    "type": "reel",
@@ -891,53 +818,16 @@
    "caption": "One DJ from the ceremony to the last song. Premium: 8 hours, $3,955 flat. Which part of the day are you most nervous about?\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
   },
   {
-   "slot": "2026-12-30 19:00",
+   "slot": "2026-12-29 09:00",
    "order": 2,
-   "id": "story-deep-gm2",
+   "id": "story-planner",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-gm2.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/planner.mp4"
    ]
   },
   {
-   "slot": "2026-12-30 19:00",
-   "order": 3,
-   "id": "story-c-all-3",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-all-3.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-30 21:00",
-   "order": 1,
-   "id": "deep-air2",
-   "type": "reel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-air2.mp4"
-   ],
-   "caption": "Pinch, swipe, glide. That is the whole lesson. No camera? Touch works too, and the camera picture never leaves your device. Air Strings is free.\n\n🌐 hersky.info\n✉️ Inquiries: hersky.ott@gmail.com\n\n#musictech #airharp #newinstrument #musicproducer #hersky"
-  },
-  {
-   "slot": "2026-12-30 21:00",
-   "order": 2,
-   "id": "story-sites",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/sites.mp4"
-   ]
-  },
-  {
-   "slot": "2026-12-30 21:00",
-   "order": 3,
-   "id": "story-c-gigbag-3",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-gigbag-3.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-31 09:00",
+   "slot": "2026-12-29 10:00",
    "order": 1,
    "id": "c-bilingual",
    "type": "carousel",
@@ -949,35 +839,16 @@
    "caption": "Bilingue? Nous aussi. English and French MC for Ottawa and Gatineau weddings.\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#mariagegatineau #gatineauwedding #ottawawedding #weddingdj #hersky"
   },
   {
-   "slot": "2026-12-31 09:00",
+   "slot": "2026-12-29 10:00",
    "order": 2,
-   "id": "story-deep-air2",
+   "id": "story-c-apps-4",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-air2.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-apps-4.jpg"
    ]
   },
   {
-   "slot": "2026-12-31 09:00",
-   "order": 3,
-   "id": "story-rack",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/rack.mp4"
-   ]
-  },
-  {
-   "slot": "2026-12-31 11:00",
-   "order": 1,
-   "id": "deep-vj3",
-   "type": "reel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-vj3.mp4"
-   ],
-   "caption": "Offline? Phone remote? Lights? Strobe? Here are the answers for HERSKY VJ. $69.99 CAD, one time, with a free 15-minute demo. Ask your question below.\n\n🌐 hersky.info/vj\n✉️ Inquiries: hersky.ott@gmail.com\n\n#vj #livevisuals #djlife #lightshow #hersky"
-  },
-  {
-   "slot": "2026-12-31 13:00",
+   "slot": "2026-12-29 11:00",
    "order": 1,
    "id": "c-songqueue",
    "type": "carousel",
@@ -989,26 +860,16 @@
    "caption": "HERSKY SongQueue: guests scan, send a song, and we see it live in the booth. No yelling needed.\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
   },
   {
-   "slot": "2026-12-31 13:00",
+   "slot": "2026-12-29 11:00",
    "order": 2,
-   "id": "story-deep-vj3",
+   "id": "story-floorkill",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-vj3.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/floorkill.mp4"
    ]
   },
   {
-   "slot": "2026-12-31 16:00",
-   "order": 1,
-   "id": "deep-pl3",
-   "type": "reel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-pl3.mp4"
-   ],
-   "caption": "What must play, what must never play, and how the night should run. Tell us all three in the Vibe Planner, free for our couples. What is on your never-play list?\n\n🌐 beatmasterdj.ca\n✉️ Inquiries: hersky.ott@gmail.com\n\n#ottawawedding #gatineauwedding #weddingplanning #weddingdj #hersky"
-  },
-  {
-   "slot": "2026-12-31 19:00",
+   "slot": "2026-12-29 12:00",
    "order": 1,
    "id": "pass",
    "type": "reel",
@@ -1018,26 +879,16 @@
    "caption": "Buy all three for $117.99, or get every HERSKY app for $9 CAD a month. Renews monthly, cancel any time. Which way would you go?\n\n🎛️ Try them free: hersky.info/shop\n🌐 Everything HERSKY: hersky.info\n\n#djapps #djlife #musicproducer #beatmaking #hersky"
   },
   {
-   "slot": "2026-12-31 19:00",
+   "slot": "2026-12-29 12:00",
    "order": 2,
-   "id": "story-deep-pl3",
+   "id": "story-vjapp",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-pl3.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/vjapp.mp4"
    ]
   },
   {
-   "slot": "2026-12-31 21:00",
-   "order": 1,
-   "id": "deep-rack3",
-   "type": "reel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-rack3.mp4"
-   ],
-   "caption": "304 machines, 50 ways to form a sound and 80 ways to wreck it. What you make is yours, saved as WAV. HERSKY Rack is $29 CAD, one time. Two instruments are free with no time limit.\n\n🌐 hersky.info/shop\n✉️ Inquiries: hersky.ott@gmail.com\n\n#sounddesign #dubstep #riddim #musicproducer #hersky"
-  },
-  {
-   "slot": "2027-01-01 09:00",
+   "slot": "2026-12-29 13:00",
    "order": 1,
    "id": "c-mentor",
    "type": "carousel",
@@ -1051,79 +902,88 @@
    "caption": "Three monthly tracks, one teacher: a working DJ.\n\nHobbyist $400/month · Performer $375/month · Pro $350/month\nOttawa or online.\n\n🎧 beatmasterdj.ca/mentorship\n\n#djtips #learntodj #djlife #ottawadj #hersky"
   },
   {
-   "slot": "2027-01-01 09:00",
+   "slot": "2026-12-29 13:00",
    "order": 2,
-   "id": "story-deep-rack3",
+   "id": "story-sounds",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-rack3.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/sounds.mp4"
    ]
   },
   {
-   "slot": "2027-01-01 11:00",
+   "slot": "2026-12-29 14:00",
    "order": 1,
-   "id": "deep-sq3",
+   "id": "planner",
    "type": "reel",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-sq3.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/planner.mp4"
    ],
-   "caption": "Gold, neon, blush or classic, with your names on it. Table tents, cards or a full poster, all from SongQueue's QR Studio. It is a working demo, so ask for it with your booking.\n\n🌐 beatmasterdj.ca\n✉️ Inquiries: hersky.ott@gmail.com\n\n#weddingdj #ottawawedding #songrequest #djlife #hersky"
+   "caption": "Every couple asks these three 😂 QR song requests and a do-not-play list. The planner is free for our couples. What's on your do-not-play list?\n\n📅 beatmasterdj.ca\n🌐 Everything HERSKY: hersky.info\n\n#ottawawedding #gatineauwedding #weddingdj #ottawadj #hersky"
   },
   {
-   "slot": "2027-01-01 16:00",
-   "order": 1,
-   "id": "deep-snd3",
-   "type": "reel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-snd3.mp4"
-   ],
-   "caption": "Crew, Steps, Jam, Orbit, Bounce, Draw. Six ways to make a beat in HERSKY Sounds. $19 CAD, one time, free 10-minute demo. Which one would you try first?\n\n🌐 hersky.info/shop\n✉️ Inquiries: hersky.ott@gmail.com\n\n#beatmaking #musicproducer #makebeats #musicapp #hersky"
-  },
-  {
-   "slot": "2027-01-01 16:00",
+   "slot": "2026-12-29 14:00",
    "order": 2,
-   "id": "story-deep-sq3",
+   "id": "story-c-web-2",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-sq3.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-web-2.jpg"
    ]
   },
   {
-   "slot": "2027-01-01 21:00",
+   "slot": "2026-12-29 15:00",
    "order": 1,
-   "id": "deep-gm3",
+   "id": "vjapp",
    "type": "reel",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-gm3.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/vjapp.mp4"
    ],
-   "caption": "Ship battles, a giant skeleton and an avalanche, all running in a web page. Free, no download. Guess how many games are on our site.\n\n🌐 hersky.info\n✉️ Inquiries: hersky.ott@gmail.com\n\n#browsergames #indiegames #gamenight #freegames #hersky"
+   "caption": "The light show behind the DJ is an app we built. It hears the track and moves by itself. HERSKY VJ: $69.99 CAD once, or $9/month for every HERSKY app. The free demo runs 15 minutes at a time.\n\n🎛️ hersky.info/vj\n🌐 Everything HERSKY: hersky.info\n\n#vj #livevisuals #djlife #visuals #hersky"
   },
   {
-   "slot": "2027-01-01 21:00",
+   "slot": "2026-12-29 15:00",
    "order": 2,
-   "id": "story-deep-snd3",
+   "id": "story-c-web-3",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-snd3.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-web-3.jpg"
    ]
   },
   {
-   "slot": "2027-01-02 11:00",
+   "slot": "2026-12-29 16:00",
    "order": 1,
-   "id": "deep-air3",
+   "id": "sounds",
    "type": "reel",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-air3.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/sounds.mp4"
    ],
-   "caption": "Pick a key, shape the sound, send MIDI to your DAW, or save a WAV and a MIDI file. Air Strings is free. Producers, what would you layer it with?\n\n🌐 hersky.info\n✉️ Inquiries: hersky.ott@gmail.com\n\n#musictech #airharp #newinstrument #musicproducer #hersky"
+   "caption": "🔊 Sound on. Tap a box, a drummer shows up. Tap six, you've got a band. HERSKY Sounds: $19 CAD once, works on your phone.\n\n🎛️ Try them free: hersky.info/shop\n🌐 Everything HERSKY: hersky.info\n\n#djapps #djlife #musicproducer #beatmaking #hersky"
   },
   {
-   "slot": "2027-01-02 11:00",
+   "slot": "2026-12-29 16:00",
    "order": 2,
-   "id": "story-deep-gm3",
+   "id": "story-corp",
    "type": "story",
    "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/deep-gm3.mp4"
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/corp.mp4"
+   ]
+  },
+  {
+   "slot": "2026-12-29 17:00",
+   "order": 1,
+   "id": "rack",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/rack.mp4"
+   ],
+   "caption": "🔊 Sound on. This slime is a bass patch. HERSKY Rack: 304 sound machines, $29 CAD once. Grimjaw, the purple one, is free to play.\n\n🎛️ Try them free: hersky.info/shop\n🌐 Everything HERSKY: hersky.info\n\n#riddim #dubstep #sounddesign #musicproducer #hersky"
+  },
+  {
+   "slot": "2026-12-29 17:00",
+   "order": 2,
+   "id": "story-c-private-2",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/story/c-private-2.jpg"
    ]
   }
  ]
