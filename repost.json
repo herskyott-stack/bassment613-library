@@ -1,0 +1,19 @@
+{
+ "rule": "Repost top posts about 90 days later. Never repost anything with a deal, promo code, discount or end date.",
+ "items": [
+  {
+   "id": "dj-lesson",
+   "first_posted": "2026-12-25",
+   "views_at_pick": 1090,
+   "repost_on": "2027-03-25",
+   "account": "17841444167966657",
+   "account_name": "beatmasterdj.ca",
+   "type": "reel",
+   "media": [
+    "https://drive.google.com/uc?export=download&id=17g1hfU8IFty1Uk61gsEzFb6BdK8tJin1"
+   ],
+   "caption": "Why your mixes sound messy, in 28 seconds. Sound on 🔊\n\nLearn it 1-on-1, Ottawa or online: beatmasterdj.ca/mentorship\nEverything HERSKY: hersky.info\n\n#learntodj #djtips #beatmatching #phrasing #hersky",
+   "reposted": false
+  }
+ ]
+}

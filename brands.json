@@ -1,0 +1,268 @@
+{
+ "timezone": "America/Toronto",
+ "items": [
+  {
+   "slot": "2026-12-27 12:00",
+   "order": 1,
+   "id": "m-festfit",
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-festfit-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-festfit-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-festfit-3.jpg"
+   ],
+   "caption": "Festival kit: Neon Circuit bandana, Toxic Drip fanny pack, Sunset Grid flag. Which one are you bringing?\n\nMade to order. US$5.95 flat shipping in Canada and the US, free over US$75.\nSpin it in 3D: hersky.info/merch\n\n#ravewear #festivalfashion #hersky #riddim #edm"
+  },
+  {
+   "slot": "2026-12-27 12:00",
+   "order": 2,
+   "id": "s04-who",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s04-who.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-27 18:00",
+   "order": 1,
+   "id": "c-sell",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-sell-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-sell-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-sell-3.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-sell-4.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-sell-5.jpg"
+   ],
+   "caption": "DJs, producers, bands, visual artists, music brands: BASSMENT 613 is taking seller applications. A person reads every one.\n\nSelling and payouts open later. Apply now: thecapitaltea.ca/submit\n\nWhat would you sell first?\n\n#ottawamusic #613 #producer #dubstep #riddim"
+  },
+  {
+   "slot": "2026-12-27 18:00",
+   "order": 2,
+   "id": "s05-apply",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s05-apply.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-28 12:00",
+   "order": 1,
+   "id": "m-toxic",
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-toxic.mp4"
+   ],
+   "caption": "Toxic Drip, the all-over hockey jersey. US$64.99.\n\nMade to order. US$5.95 flat shipping in Canada and the US, free over US$75.\nSpin it in 3D: hersky.info/merch\n\n#ravewear #festivalfashion #hersky #riddim #edm"
+  },
+  {
+   "slot": "2026-12-28 12:00",
+   "order": 2,
+   "id": "s06-ninety",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s06-ninety.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-28 18:00",
+   "order": 1,
+   "id": "s03-find",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s03-find.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-29 12:00",
+   "order": 1,
+   "id": "m-hats",
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-hats-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-hats-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-hats-3.jpg"
+   ],
+   "caption": "Three hats for the rail. Shockwave, Seventies or Three Bar: which one's yours?\n\nMade to order. US$5.95 flat shipping in Canada and the US, free over US$75.\nSpin it in 3D: hersky.info/merch\n\n#ravewear #festivalfashion #hersky #riddim #edm"
+  },
+  {
+   "slot": "2026-12-29 12:00",
+   "order": 2,
+   "id": "s07-first100",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s07-first100.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-29 18:00",
+   "order": 1,
+   "id": "c-library",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-library-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-library-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-library-3.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-library-4.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-library-5.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-library-6.jpg"
+   ],
+   "caption": "1,070,003 sounds is a lot to scroll. Start with BPM and key, then pick a genre.\n\nPreviews play in your browser now. Downloads open later: thecapitaltea.ca/samples\n\nWhat BPM are you working at right now?\n\n#ottawamusic #613 #producer #dubstep #riddim"
+  },
+  {
+   "slot": "2026-12-30 12:00",
+   "order": 1,
+   "id": "m-sunset",
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-sunset.mp4"
+   ],
+   "caption": "Sunset Grid, the heavy basketball jersey. US$54.99.\n\nMade to order. US$5.95 flat shipping in Canada and the US, free over US$75.\nSpin it in 3D: hersky.info/merch\n\n#ravewear #festivalfashion #hersky #riddim #edm"
+  },
+  {
+   "slot": "2026-12-30 12:00",
+   "order": 2,
+   "id": "s10-rules",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s10-rules.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-30 18:00",
+   "order": 1,
+   "id": "r-split",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/r-split.mp4"
+   ],
+   "caption": "You keep 90%. The first 100 approved sellers keep 95% on merch, samples and art.\n\nSelling opens later, applications are open: thecapitaltea.ca/submit\n\n#ottawamusic #613 #producer #dubstep #riddim"
+  },
+  {
+   "slot": "2026-12-31 12:00",
+   "order": 1,
+   "id": "m-hoods",
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-hoods-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-hoods-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-hoods-3.jpg"
+   ],
+   "caption": "Heavy hoodies: Vortex, Two Minds, Meltdown. Pick one 👇\n\nMade to order. US$5.95 flat shipping in Canada and the US, free over US$75.\nSpin it in 3D: hersky.info/merch\n\n#ravewear #festivalfashion #hersky #riddim #edm"
+  },
+  {
+   "slot": "2026-12-31 12:00",
+   "order": 2,
+   "id": "s08-tickets",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s08-tickets.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-31 18:00",
+   "order": 1,
+   "id": "r-library",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/r-library.mp4"
+   ],
+   "caption": "1,070,003 sounds in one library. Hear them before you want them.\n\nPreviews are open, downloads come later: thecapitaltea.ca/samples\n\n#ottawamusic #613 #producer #dubstep #riddim"
+  },
+  {
+   "slot": "2027-01-01 12:00",
+   "order": 1,
+   "id": "m-pharaoh",
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-pharaoh.mp4"
+   ],
+   "caption": "Pharaoh, the backpack. US$64.99. What goes in it first?\n\nMade to order. US$5.95 flat shipping in Canada and the US, free over US$75.\nSpin it in 3D: hersky.info/merch\n\n#ravewear #festivalfashion #hersky #riddim #edm"
+  },
+  {
+   "slot": "2027-01-01 12:00",
+   "order": 2,
+   "id": "s09-resale",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s09-resale.jpg"
+   ]
+  },
+  {
+   "slot": "2027-01-01 18:00",
+   "order": 1,
+   "id": "c-royalty",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-royalty-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-royalty-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-royalty-3.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-royalty-4.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-royalty-5.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-royalty-6.jpg"
+   ],
+   "caption": "Every split, in one post. 90% to you on every sale. 95% on merch, samples and art for the first 100 approved sellers. 5% to the artist on ticket resales, if you turn it on.\n\nPayouts are not open yet. Applications are: thecapitaltea.ca/submit\n\n#ottawamusic #613 #producer #dubstep #riddim"
+  },
+  {
+   "slot": "2027-01-02 12:00",
+   "order": 1,
+   "id": "m-watch",
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-watch.mp4"
+   ],
+   "caption": "Watchers, the weekender duffle. US$109.99. It's looking at you too.\n\nMade to order. US$5.95 flat shipping in Canada and the US, free over US$75.\nSpin it in 3D: hersky.info/merch\n\n#ravewear #festivalfashion #hersky #riddim #edm"
+  },
+  {
+   "slot": "2027-01-02 12:00",
+   "order": 2,
+   "id": "s11-plans",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s11-plans.jpg"
+   ]
+  }
+ ]
+}
