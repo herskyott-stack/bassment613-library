@@ -1,0 +1,65 @@
+<!DOCTYPE html><meta charset=utf8><style>body{margin:0}canvas{display:block}</style><canvas id=c></canvas><script>
+const C='#FF4F54',K='#18191B',W='#F0EBE0',c=document.getElementById('c'),x=c.getContext('2d');
+const BAR=60/140*4,ST=BAR/16,M=72;let H=1920;
+const P={kick:[0,6,10],snare:[8],hat:[0,2,4,6,8,10,12,13,14,15],bass:[0,3,6,9,12]};
+const ease=u=>{u=Math.max(0,Math.min(1,u));return 1-Math.pow(1-u,4)};
+const R=(X,Y,w,h,r,f)=>{x.beginPath();x.roundRect(X,Y,w,h,r);x.fillStyle=f;x.fill()};
+function size(h){H=h;c.width=1080;c.height=h}
+function bg(f){x.fillStyle=f;x.fillRect(0,0,1080,H)}
+function brand(f,y=250){x.fillStyle=f;x.font='44px Anton';x.textAlign='left';x.fillText('BASSMENT 613',M,y)}
+function head(lines,y,f,o={}){const mw=o.w||936,mx=o.max||330;x.textAlign='left';x.font='100px Anton';
+ let s=Math.min(mx,...lines.map(l=>mw/x.measureText(l).width*100));x.font=s+'px Anton';x.fillStyle=f;
+ lines.forEach((l,i)=>{const u=ease(((o.u??9)-i*.07)/.2);x.save();x.beginPath();x.rect(0,y+i*s*1.13-s*.1,1080,s*1.2);x.clip();x.fillText(l,o.x||M,y+s*.92+i*s*1.13+(1-u)*s*1.1);x.restore()});return y+lines.length*s*1.13}
+function sub(lines,y,f,s=50){x.textAlign='left';x.fillStyle=f;x.font='600 '+s+'px Inter';lines.forEach((l,i)=>x.fillText(l,M,y+s+i*s*1.35));return y+lines.length*s*1.35}
+// how hard a step track is hitting at t (0..1)
+function hit(k,t){const s=t/ST,b=Math.floor(s/16),p=s-b*16;let v=0;for(const n of P[k]){if(p>=n)v=Math.max(v,Math.exp(-(p-n)*.75))}return v}
+function record(X,Y,r,a,A,B,L){x.save();x.translate(X,Y);x.rotate(a);x.beginPath();x.arc(0,0,r,0,7);x.fillStyle=A;x.fill();x.strokeStyle=B;x.lineWidth=r*.013;
+ for(const q of[.9,.8,.7,.6]){x.beginPath();x.arc(0,0,r*q,.25,6);x.stroke()}x.beginPath();x.arc(0,0,r*.38,0,7);x.fillStyle=L;x.fill();
+ x.fillStyle=A;x.font=r*.13+'px Anton';x.textAlign='center';x.fillText('613',0,-r*.12);x.beginPath();x.arc(0,0,r*.035,0,7);x.fill();x.restore()}
+function pads(t,X,Y,s,off,col){const m=['kick','hat','snare','bass'];for(let i=0;i<16;i++){const k=m[(i*7+(i>>2))%4],on=hit(k,t)*(Math.floor(t/ST*.5+i*5)%3!=1?1:.15);const q=s/4,g=q*.1;R(X+(i%4)*q+g/2,Y+(i>>2)*q+g/2,q-g,q-g,q*.12,off);x.globalAlpha=on;R(X+(i%4)*q+g/2,Y+(i>>2)*q+g/2,q-g,q-g,q*.12,col);x.globalAlpha=1}}
+function art(X,Y,s,A,B,D){x.save();x.beginPath();x.rect(X,Y,s,s*1.25);x.clip();x.fillStyle=A;x.fillRect(X,Y,s,s*1.25);
+ x.fillStyle=B;x.beginPath();x.arc(X+s*.5,Y+s*.46,s*.34,0,7);x.fill();x.fillStyle=A;for(let i=0;i<6;i++)x.fillRect(X,Y+s*(.48+i*.06),s,s*(.008+i*.006));
+ x.fillStyle=D;for(let i=0;i<9;i++){const h=s*[.18,.34,.22,.5,.3,.42,.2,.36,.16][i];x.fillRect(X+s*(.09+i*.093),Y+s*1.02-h,s*.07,h)}
+ x.font=s*.15+'px Anton';x.textAlign='center';x.fillText('LOW END',X+s*.5,Y+s*1.19);x.restore()}
+function tee(X,Y,s,f,A,B,D){x.save();x.translate(X,Y);x.scale(s,s);x.beginPath();x.moveTo(.34,.04);x.quadraticCurveTo(.5,.17,.66,.04);x.lineTo(.8,.09);x.lineTo(1,.36);x.lineTo(.84,.47);x.lineTo(.77,.38);x.lineTo(.77,1.05);x.lineTo(.23,1.05);x.lineTo(.23,.38);x.lineTo(.16,.47);x.lineTo(0,.36);x.lineTo(.2,.09);x.closePath();x.fillStyle=f;x.fill();x.restore();art(X+s*.33,Y+s*.27,s*.34,A,B,D)}
+function wave(k,X,Y,w,h,f,seed){x.fillStyle=f;const n=64;for(let i=0;i<n;i++){const p=i/n*16;let v=.04;for(const q of P[k])if(p>=q)v=Math.max(v,Math.exp(-(p-q)*({kick:.75,snare:.6,hat:1.5,bass:.18}[k]))*(k=='bass'?.55+.45*Math.sin(p*5):1)*(k=='hat'?.55:1));v*=.75+.25*Math.sin(i*12.9+seed);const b=Math.max(6,Math.abs(v)*h);x.fillRect(X+i*w/n,Y+h/2-b/2,w/n*.62,b)}}
+function cta(t,u,l){bg(C);record(800,1690,440+hit('kick',t)*22,t*2.4,W,K,K);brand(K);let y=head(l,290,K,{u,max:290});y=sub(['thecapitaltea.ca/submit'],y+26,K,64);sub(['Link in bio. Applications are open,','sales and payouts open later.'],y+14,K,44)}
+const scene=t=>{const b=Math.floor(t/BAR);return[b,t-b*BAR]};
+const V={
+nojob(t){let[b,u]=scene(t);const k=hit('kick',t);
+ if(b==0){bg(K);pads(t,M,800,936,'#2A2C2F',C);brand(W);head(['NO JOB?'],290,W,{u:9,max:400})}
+ else if(b==1){bg(C);pads(t,M,800,936,'#E43F45',W);brand(K);head(['GOT SOUNDS?'],290,K,{u,max:400})}
+ else if(b==2){bg(W);brand(K);const y=head(['SEND US','YOUR LINKS'],290,K,{u});const r=['What you make','Your links','Your email'];r.forEach((l,i)=>{const v=ease((u-.15-i*.22)/.25);R(M,y+50+i*190,936*v,160,24,K);if(v>.9){x.fillStyle=W;x.font='600 56px Inter';x.textAlign='left';x.fillText(l,M+48,y+150+i*190);x.strokeStyle=C;x.lineWidth=14;x.lineCap='round';x.lineJoin='round';x.beginPath();x.moveTo(880,y+130+i*190);x.lineTo(905,y+155+i*190);x.lineTo(950,y+103+i*190);x.stroke()}})}
+ else if(b==3){bg(K);brand(W);head(['A REAL PERSON','REVIEWS IT'],290,W,{u});const v=ease((u-BAR/2)/.12);if(u>BAR/2){x.save();x.translate(540,1110);x.rotate(-.13);x.scale(1.7-.7*v,1.7-.7*v);x.strokeStyle=C;x.lineWidth=20;x.strokeRect(-420,-150,840,300);x.fillStyle=C;x.font='210px Anton';x.textAlign='center';x.fillText('APPROVED',0,82);x.restore()}}
+ else if(b<6){u=t-4*BAR;bg(W);brand(K);head(['YOU KEEP'],290,K,{u,max:250});const v=ease(u/.7);x.save();x.translate(540,1060);x.lineWidth=150;x.strokeStyle='#D5CEBF';x.beginPath();x.arc(0,0,350,0,7);x.stroke();x.strokeStyle=C;x.beginPath();x.arc(0,0,350+k*10,-Math.PI/2,-Math.PI/2+Math.PI*2*.9*v);x.stroke();x.fillStyle=K;x.font='230px Anton';x.textAlign='center';x.fillText(Math.round(90*v)+'%',0,70);x.font='600 46px Inter';x.fillText('of every sale',0,150);x.restore()}
+ else if(b==6){bg(K);brand(W);let y=head(['FIRST 100','APPROVED','KEEP 95%'],290,W,{u,max:300});sub(['On samples, merch and art'],y+20,W,56);for(let i=0;i<100;i++){const v=u/BAR*130>i;R(M+(i%20)*47,y+150+Math.floor(i/20)*47,36,36,6,v?C:'#303236')}}
+ else cta(t,t-7*BAR,['APPLY','NOW'])},
+build(t){let[b,u]=scene(t);const N=['kick','snare','hat','bass'];
+ if(b>=8)return cta(t,t-8*BAR,['SELL YOUR','SOUNDS']);
+ const bgc=b<4?K:b<6?C:W,fg=b<4?W:K;bg(bgc);brand(fg);
+ const T=[['HEAR A PACK','GET BUILT'],['ADD ONE','SNARE'],['ADD SOME','HATS'],['ADD FILTHY','BASS'],['ALL FOUR','TOGETHER'],['ALL FOUR','TOGETHER'],['THAT’S YOUR','SAMPLE PACK'],['YOU KEEP 90%','WHEN IT SELLS']][b];
+ head(T,280,fg,{u:b==0||b==5?9:u,max:215});
+ N.forEach((n,i)=>{const on=b>=4||b>=i,act=b>=4||b==i,Y=800+i*168;const j=act?hit(n,t)*14:0;const F=b<4?(act?C:'#26282B'):b<6?K:K;R(M,Y-j/2,936,150+j,20,F);
+  x.globalAlpha=on?1:.25;const f=b<4&&act?K:W;x.fillStyle=f;x.font='58px Anton';x.textAlign='left';x.fillText(n.toUpperCase(),M+34,Y+97);wave(n,M+240,Y+18,650,114,f,i);
+  if(act){x.fillStyle=b<4?W:C;x.fillRect(M+240+650*u/BAR,Y+8,8,134)}x.globalAlpha=1})},
+art(t){let[b,u]=scene(t);const k=hit('kick',t);
+ if(b==0){bg(C);brand(K);head(['OTTAWA ARTISTS'],290,K,{u:9});const s=640+k*14;R(540-s/2-30,650-30,s+60,s*1.25+60,56,K);art(540-s/2,650,s,W,C,K)}
+ else if(b==1){bg(W);brand(K);head(['STUCK ON','YOUR PHONE?'],290,K,{u});R(330,800,420,760,60,K);art(360,850,360,C,W,K);R(360,1330,360,60,12,'#303236');R(360,1410,240,60,12,'#303236')}
+ else if(b==2){bg(K);brand(W);head(['PUT IT ON','A TEE'],290,W,{u,max:260});const v=ease(u/.25);tee(140,860+(1-v)*300-k*10,800,W,W,C,K)}
+ else if(b==3){bg(C);brand(K);head(['PUT IT ON','A POSTER'],290,K,{u,max:260});const v=ease(u/.25);x.save();x.translate(540,1230+(1-v)*300);x.rotate(-.05+k*.012);art(-270,-340,540,K,W,C);x.restore()}
+ else if(b==4){bg(W);brand(K);head(['OR ON A','RECORD SLEEVE'],290,K,{u});const v=ease((u-.1)/.4);record(480+v*250,1160,300,t*3,K,'#4a4c50',C);x.save();x.beginPath();x.rect(M+20,850,620,620);x.clip();art(M+20,850-40,620,C,W,K);x.restore()}
+ else if(b<7){u=t-5*BAR;bg(K);brand(W);let y=head(['ONE STOREFRONT.','YOU KEEP 90%.'],290,W,{u});sub(['First 100 approved sellers keep 95%','on merch, samples and art.'],y+12,W,48);const v=ease((u-.1)/.3);[0,1,2].forEach(i=>{const X=M+i*318,Y=880+(1-v)*(200+i*90);R(X,Y,300,470,20,W);R(X+20,Y+385,170,24,6,K);R(X+20,Y+425,100,24,6,C)});const Y=880+(1-v)*200;tee(M+30,Y+60,240,K,K,C,W);art(M+318+45,Y+90+(1-v)*90,210,C,W,K);record(M+636+150,Y+190+(1-v)*180,115,t*3,K,'#55575b',C)}
+ else cta(t,t-7*BAR,['OPEN YOUR','STOREFRONT'])}};
+// ---- carousels, 1080x1350
+function foot(f,n){x.fillStyle=f;x.font='600 34px Inter';x.textAlign='left';x.fillText('@bassment613',M,1270);if(n){x.textAlign='right';x.fillText(n,1008,1270)}}
+const S={
+pack:[()=>{bg(C);brand(K,130);head(['WHAT GOES IN','YOUR FIRST','SAMPLE PACK'],160,K,{max:185});pads(.08*ST,M,810,410,'#E43F45',W);record(790,1015,205,.4,K,W,W);foot(K,'Save this')},
+()=>{bg(K);brand(W,130);let y=head(['1. DRUMS'],160,W,{max:250});sub(['Kicks, snares, claps and hats, one hit','per file. Trim the silence at the start.'],y+10,W,46);['kick','snare','hat'].forEach((n,i)=>{R(M,650+i*180,936,158,20,C);x.fillStyle=K;x.font='58px Anton';x.textAlign='left';x.fillText(n.toUpperCase(),M+34,750+i*180);wave(n,M+240,672+i*180,650,114,K,i)});foot(W,'1/5')},
+()=>{bg(W);brand(K,130);let y=head(['2. BASS'],160,K,{max:250});sub(['Growls, subs and wubs. Export single','notes so people can play them.'],y+10,K,46);R(M,650,936,460,24,K);wave('bass',M+50,690,836,380,C,3);foot(K,'2/5')},
+()=>{bg(C);brand(K,130);let y=head(['3. LOOPS'],160,K,{max:250});sub(['Cut them to loop clean. Put the BPM','and key in the file name.'],y+10,K,46);['growl_loop_140_Fm.wav','drums_loop_140.wav','stab_loop_140_Am.wav'].forEach((l,i)=>{R(M,650+i*160,936,136,20,K);x.fillStyle=W;x.font='600 50px Inter';x.textAlign='left';x.fillText(l,M+44,736+i*160)});foot(K,'3/5')},
+()=>{bg(K);brand(W,130);let y=head(['4. ONLY','YOUR WORK'],160,W,{max:230});sub(['No sounds lifted from other packs.','No bootlegs or unlicensed remixes.','Those get taken down.'],y+14,W,48);record(700,1170,215,.5,C,W,W);foot(W,'4/5')},
+()=>{bg(C);record(760,1165,150,.4,W,K,K);brand(K,130);let y=head(['5. SEND US','YOUR LINKS'],160,K,{max:240});y=sub(['thecapitaltea.ca/submit'],y+14,K,62);sub(['A person reviews every application.','You keep 90% of every sale. Sales and','payouts open later.'],y+10,K,42);foot(K,'5/5')}],
+tag:[()=>{bg(K);brand(W,130);head(['WHO’S THE','MOST SLEPT-ON','ARTIST IN OTTAWA?'],160,W);record(540,1200,420,.3,C,W,W)},
+()=>{bg(W);brand(K,130);let y=head(['TAG THEM.'],160,K);['Producers','DJs and bands','Visual artists','Merch brands'].forEach((l,i)=>{R(M,y+40+i*150,936,128,20,i%2?K:C);x.fillStyle=i%2?W:K;x.font='66px Anton';x.textAlign='left';x.fillText(l.toUpperCase(),M+40,y+129+i*150)});foot(K,'Swipe')},
+()=>{bg(C);record(760,1165,150,.4,W,K,K);brand(K,130);let y=head(['WE’RE LOOKING','FOR SELLERS'],160,K);y=sub(['Samples, merch, art and tickets.','You keep 90% of every sale.'],y+14,K,48);y=sub(['thecapitaltea.ca/submit'],y+16,K,60);sub(['Applications are open. Sales','and payouts open later.'],y+10,K,42)}]};
+</script>

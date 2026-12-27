@@ -3,6 +3,19 @@
  "items": [
   {
    "slot": "2026-12-27 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop02-video",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/reel02.mp4"
+   ],
+   "caption": "Dark arts: 10 pieces, and the idea behind each one.\n\n1. Reaper, US$84.99\n2. Widow, US$64.99\n3. Plague Doctor, US$54.99\n4. Kraken, US$60.99\n5. Reaper, US$54.99\n6. Death Moth, US$52.99\n7. Last Card, US$37.99\n8. Hydra, US$64.99\n9. Scorpion, US$84.99\n10. Bone Yard Pin Set, US$17.99\n\nPrice sheet: 2 pieces 5% off, 3 are 7%, 4 are 10%, 5 or more 15%. Mix anything.\nWhere: hersky.info/merch\nMade to order. US$5.95 shipping in Canada and the US, free over US$75.\n\nWhich number are you taking?\n\n#hersky #ravewear #festivalfashion #riddim",
+   "ai": true
+  },
+  {
+   "slot": "2026-12-27 12:00",
    "order": 2,
    "id": "s04-who",
    "account": "17841480864331628",
@@ -11,6 +24,18 @@
    "media": [
     "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s04-who.jpg"
    ]
+  },
+  {
+   "slot": "2026-12-27 12:00",
+   "order": 3,
+   "id": "r-build",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/r-build.mp4"
+   ],
+   "caption": "One kick, one snare, some hats and a filthy bass. That's the start of a sample pack.\n\nWe're looking for producers to sell theirs on BASSMENT 613. You keep 90% of every sale. Applications are open, sales and payouts open later: thecapitaltea.ca/submit\n\nWhat are you making at 140?\n\n#ottawamusic #613 #producer #dubstep #samplepack"
   },
   {
    "slot": "2026-12-27 18:00",
@@ -30,165 +55,6 @@
   },
   {
    "slot": "2026-12-27 18:00",
-   "order": 2,
-   "id": "s05-apply",
-   "account": "17841480864331628",
-   "account_name": "bassment613",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s05-apply.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-28 12:00",
-   "order": 2,
-   "id": "s06-ninety",
-   "account": "17841480864331628",
-   "account_name": "bassment613",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s06-ninety.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-28 18:00",
-   "order": 1,
-   "id": "s03-find",
-   "account": "17841480864331628",
-   "account_name": "bassment613",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s03-find.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-29 12:00",
-   "order": 2,
-   "id": "s07-first100",
-   "account": "17841480864331628",
-   "account_name": "bassment613",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s07-first100.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-29 18:00",
-   "order": 1,
-   "id": "c-library",
-   "account": "17841480864331628",
-   "account_name": "bassment613",
-   "type": "carousel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-library-1.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-library-2.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-library-3.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-library-4.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-library-5.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-library-6.jpg"
-   ],
-   "caption": "1,070,003 sounds is a lot to scroll. Start with BPM and key, then pick a genre.\n\nPreviews play in your browser now. Downloads open later: thecapitaltea.ca/samples\n\nWhat BPM are you working at right now?\n\n#ottawamusic #613 #producer #dubstep #riddim"
-  },
-  {
-   "slot": "2026-12-30 12:00",
-   "order": 2,
-   "id": "s10-rules",
-   "account": "17841480864331628",
-   "account_name": "bassment613",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s10-rules.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-30 18:00",
-   "order": 1,
-   "id": "r-split",
-   "account": "17841480864331628",
-   "account_name": "bassment613",
-   "type": "reel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/r-split.mp4"
-   ],
-   "caption": "You keep 90%. The first 100 approved sellers keep 95% on merch, samples and art.\n\nSelling opens later, applications are open: thecapitaltea.ca/submit\n\n#ottawamusic #613 #producer #dubstep #riddim"
-  },
-  {
-   "slot": "2026-12-31 12:00",
-   "order": 2,
-   "id": "s08-tickets",
-   "account": "17841480864331628",
-   "account_name": "bassment613",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s08-tickets.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-31 18:00",
-   "order": 1,
-   "id": "r-library",
-   "account": "17841480864331628",
-   "account_name": "bassment613",
-   "type": "reel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/r-library.mp4"
-   ],
-   "caption": "1,070,003 sounds in one library. Hear them before you want them.\n\nPreviews are open, downloads come later: thecapitaltea.ca/samples\n\n#ottawamusic #613 #producer #dubstep #riddim"
-  },
-  {
-   "slot": "2027-01-01 12:00",
-   "order": 2,
-   "id": "s09-resale",
-   "account": "17841480864331628",
-   "account_name": "bassment613",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s09-resale.jpg"
-   ]
-  },
-  {
-   "slot": "2027-01-01 18:00",
-   "order": 1,
-   "id": "c-royalty",
-   "account": "17841480864331628",
-   "account_name": "bassment613",
-   "type": "carousel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-royalty-1.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-royalty-2.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-royalty-3.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-royalty-4.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-royalty-5.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-royalty-6.jpg"
-   ],
-   "caption": "Every split, in one post. 90% to you on every sale. 95% on merch, samples and art for the first 100 approved sellers. 5% to the artist on ticket resales, if you turn it on.\n\nPayouts are not open yet. Applications are: thecapitaltea.ca/submit\n\n#ottawamusic #613 #producer #dubstep #riddim"
-  },
-  {
-   "slot": "2027-01-02 12:00",
-   "order": 2,
-   "id": "s11-plans",
-   "account": "17841480864331628",
-   "account_name": "bassment613",
-   "type": "story",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s11-plans.jpg"
-   ]
-  },
-  {
-   "slot": "2026-12-27 12:00",
-   "order": 1,
-   "account": "17841425199455111",
-   "account_name": "hersky.store",
-   "id": "drop02-video",
-   "type": "reel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/reel02.mp4"
-   ],
-   "caption": "Dark arts: 10 pieces, and the idea behind each one.\n\n1. Reaper, US$84.99\n2. Widow, US$64.99\n3. Plague Doctor, US$54.99\n4. Kraken, US$60.99\n5. Reaper, US$54.99\n6. Death Moth, US$52.99\n7. Last Card, US$37.99\n8. Hydra, US$64.99\n9. Scorpion, US$84.99\n10. Bone Yard Pin Set, US$17.99\n\nPrice sheet: 2 pieces 5% off, 3 are 7%, 4 are 10%, 5 or more 15%. Mix anything.\nWhere: hersky.info/merch\nMade to order. US$5.95 shipping in Canada and the US, free over US$75.\n\nWhich number are you taking?\n\n#hersky #ravewear #festivalfashion #riddim",
-   "ai": true
-  },
-  {
-   "slot": "2026-12-27 18:00",
    "order": 1,
    "account": "17841425199455111",
    "account_name": "hersky.store",
@@ -198,6 +64,17 @@
     "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/02-01.jpg"
    ],
    "caption": "The reaper wearing our circuit crown. He's not here for you, he's here for the drop.\n\nReaper, washed heavy hoodie. US$84.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2026-12-27 18:00",
+   "order": 2,
+   "id": "s05-apply",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s05-apply.jpg"
+   ]
   },
   {
    "slot": "2026-12-27 21:00",
@@ -224,6 +101,45 @@
    "caption": "A plague doctor mask in old brass. The original festival dust mask.\n\nPlague Doctor, colour pullover hoodie. US$54.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
   },
   {
+   "slot": "2026-12-28 12:00",
+   "order": 2,
+   "id": "s06-ninety",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s06-ninety.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-28 12:00",
+   "order": 3,
+   "id": "c-pack",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-pack-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-pack-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-pack-3.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-pack-4.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-pack-5.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-pack-6.jpg"
+   ],
+   "caption": "Save this for the next time you open your DAW. Drums, bass, loops, and only sounds you made yourself.\n\nGot a pack already? Send us your links: thecapitaltea.ca/submit\nApplications are open, sales and payouts open later.\n\n#ottawamusic #613 #producer #samplepack #musicproduction"
+  },
+  {
+   "slot": "2026-12-28 18:00",
+   "order": 1,
+   "id": "s03-find",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s03-find.jpg"
+   ]
+  },
+  {
    "slot": "2026-12-28 18:00",
    "order": 1,
    "account": "17841425199455111",
@@ -234,6 +150,18 @@
     "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/02-04.jpg"
    ],
    "caption": "Something huge coming up from the deep, tentacles first. Named for that sub bass feeling.\n\nKraken, oversized crew. US$60.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2026-12-28 18:00",
+   "order": 3,
+   "id": "r-art",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/r-art.mp4"
+   ],
+   "caption": "Ottawa artists: tees, posters, record sleeves. If you make art for the music scene, we want it on BASSMENT 613.\n\nYou keep 90% of every sale. The first 100 approved sellers keep 95% on merch, samples and art. Applications are open, sales and payouts open later: thecapitaltea.ca/submit\n\nTag an artist whose work should be on a shirt.\n\n#ottawaartist #ottawamusic #613 #merch #posterart"
   },
   {
    "slot": "2026-12-28 21:00",
@@ -258,6 +186,48 @@
     "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/02-06.jpg"
    ],
    "caption": "A death's head moth, always flying at the brightest light in the room. Relatable.\n\nDeath Moth, heavyweight hoodie. US$52.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2026-12-29 12:00",
+   "order": 2,
+   "id": "s07-first100",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s07-first100.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-29 12:00",
+   "order": 3,
+   "id": "c-tag",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-tag-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-tag-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-tag-3.jpg"
+   ],
+   "caption": "Who's the most slept-on artist in Ottawa? Tag them below.\n\nProducers, DJs, bands, visual artists, merch brands. We're taking seller applications now, sales and payouts open later: thecapitaltea.ca/submit\n\n#ottawamusic #613 #ottawaartist #producer #supportlocal"
+  },
+  {
+   "slot": "2026-12-29 18:00",
+   "order": 1,
+   "id": "c-library",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-library-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-library-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-library-3.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-library-4.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-library-5.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-library-6.jpg"
+   ],
+   "caption": "1,070,003 sounds is a lot to scroll. Start with BPM and key, then pick a genre.\n\nPreviews play in your browser now. Downloads open later: thecapitaltea.ca/samples\n\nWhat BPM are you working at right now?\n\n#ottawamusic #613 #producer #dubstep #riddim"
   },
   {
    "slot": "2026-12-29 18:00",
@@ -294,6 +264,29 @@
     "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/02-09.jpg"
    ],
    "caption": "A scorpion glowing like coals. Small animal, big warning.\n\nScorpion, washed heavy hoodie. US$84.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2026-12-30 12:00",
+   "order": 2,
+   "id": "s10-rules",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s10-rules.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-30 18:00",
+   "order": 1,
+   "id": "r-split",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/r-split.mp4"
+   ],
+   "caption": "You keep 90%. The first 100 approved sellers keep 95% on merch, samples and art.\n\nSelling opens later, applications are open: thecapitaltea.ca/submit\n\n#ottawamusic #613 #producer #dubstep #riddim"
   },
   {
    "slot": "2026-12-30 18:00",
@@ -335,6 +328,29 @@
    "hold": true
   },
   {
+   "slot": "2026-12-31 12:00",
+   "order": 2,
+   "id": "s08-tickets",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s08-tickets.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-31 18:00",
+   "order": 1,
+   "id": "r-library",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/r-library.mp4"
+   ],
+   "caption": "1,070,003 sounds in one library. Hear them before you want them.\n\nPreviews are open, downloads come later: thecapitaltea.ca/samples\n\n#ottawamusic #613 #producer #dubstep #riddim"
+  },
+  {
    "slot": "2026-12-31 18:00",
    "order": 1,
    "account": "17841425199455111",
@@ -374,6 +390,34 @@
    "hold": true
   },
   {
+   "slot": "2027-01-01 12:00",
+   "order": 2,
+   "id": "s09-resale",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s09-resale.jpg"
+   ]
+  },
+  {
+   "slot": "2027-01-01 18:00",
+   "order": 1,
+   "id": "c-royalty",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-royalty-1.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-royalty-2.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-royalty-3.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-royalty-4.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-royalty-5.jpg",
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/c-royalty-6.jpg"
+   ],
+   "caption": "Every split, in one post. 90% to you on every sale. 95% on merch, samples and art for the first 100 approved sellers. 5% to the artist on ticket resales, if you turn it on.\n\nPayouts are not open yet. Applications are: thecapitaltea.ca/submit\n\n#ottawamusic #613 #producer #dubstep #riddim"
+  },
+  {
    "slot": "2027-01-01 18:00",
    "order": 1,
    "account": "17841425199455111",
@@ -411,6 +455,17 @@
    ],
    "caption": "The darker Valentine. Black heart, red wiring, nobody's chocolates.\n\nHeartwired, heavyweight tee. US$37.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #valentinesday",
    "hold": true
+  },
+  {
+   "slot": "2027-01-02 12:00",
+   "order": 2,
+   "id": "s11-plans",
+   "account": "17841480864331628",
+   "account_name": "bassment613",
+   "type": "story",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s11-plans.jpg"
+   ]
   },
   {
    "slot": "2027-01-02 18:00",
