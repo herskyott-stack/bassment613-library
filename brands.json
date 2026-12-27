@@ -3,20 +3,6 @@
  "items": [
   {
    "slot": "2026-12-27 12:00",
-   "order": 1,
-   "id": "m-festfit",
-   "account": "17841425199455111",
-   "account_name": "hersky.store",
-   "type": "carousel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-festfit-1.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-festfit-2.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-festfit-3.jpg"
-   ],
-   "caption": "Festival kit: Neon Circuit bandana, Toxic Drip fanny pack, Sunset Grid flag. Which one are you bringing?\n\nMade to order. US$5.95 flat shipping in Canada and the US, free over US$75.\nSpin it in 3D: hersky.info/merch\n\n#ravewear #festivalfashion #hersky #riddim #edm"
-  },
-  {
-   "slot": "2026-12-27 12:00",
    "order": 2,
    "id": "s04-who",
    "account": "17841480864331628",
@@ -55,18 +41,6 @@
   },
   {
    "slot": "2026-12-28 12:00",
-   "order": 1,
-   "id": "m-toxic",
-   "account": "17841425199455111",
-   "account_name": "hersky.store",
-   "type": "reel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-toxic.mp4"
-   ],
-   "caption": "Toxic Drip, the all-over hockey jersey. US$64.99.\n\nMade to order. US$5.95 flat shipping in Canada and the US, free over US$75.\nSpin it in 3D: hersky.info/merch\n\n#ravewear #festivalfashion #hersky #riddim #edm"
-  },
-  {
-   "slot": "2026-12-28 12:00",
    "order": 2,
    "id": "s06-ninety",
    "account": "17841480864331628",
@@ -86,20 +60,6 @@
    "media": [
     "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s03-find.jpg"
    ]
-  },
-  {
-   "slot": "2026-12-29 12:00",
-   "order": 1,
-   "id": "m-hats",
-   "account": "17841425199455111",
-   "account_name": "hersky.store",
-   "type": "carousel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-hats-1.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-hats-2.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-hats-3.jpg"
-   ],
-   "caption": "Three hats for the rail. Shockwave, Seventies or Three Bar: which one's yours?\n\nMade to order. US$5.95 flat shipping in Canada and the US, free over US$75.\nSpin it in 3D: hersky.info/merch\n\n#ravewear #festivalfashion #hersky #riddim #edm"
   },
   {
    "slot": "2026-12-29 12:00",
@@ -131,18 +91,6 @@
   },
   {
    "slot": "2026-12-30 12:00",
-   "order": 1,
-   "id": "m-sunset",
-   "account": "17841425199455111",
-   "account_name": "hersky.store",
-   "type": "reel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-sunset.mp4"
-   ],
-   "caption": "Sunset Grid, the heavy basketball jersey. US$54.99.\n\nMade to order. US$5.95 flat shipping in Canada and the US, free over US$75.\nSpin it in 3D: hersky.info/merch\n\n#ravewear #festivalfashion #hersky #riddim #edm"
-  },
-  {
-   "slot": "2026-12-30 12:00",
    "order": 2,
    "id": "s10-rules",
    "account": "17841480864331628",
@@ -166,20 +114,6 @@
   },
   {
    "slot": "2026-12-31 12:00",
-   "order": 1,
-   "id": "m-hoods",
-   "account": "17841425199455111",
-   "account_name": "hersky.store",
-   "type": "carousel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-hoods-1.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-hoods-2.jpg",
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-hoods-3.jpg"
-   ],
-   "caption": "Heavy hoodies: Vortex, Two Minds, Meltdown. Pick one 👇\n\nMade to order. US$5.95 flat shipping in Canada and the US, free over US$75.\nSpin it in 3D: hersky.info/merch\n\n#ravewear #festivalfashion #hersky #riddim #edm"
-  },
-  {
-   "slot": "2026-12-31 12:00",
    "order": 2,
    "id": "s08-tickets",
    "account": "17841480864331628",
@@ -200,18 +134,6 @@
     "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/r-library.mp4"
    ],
    "caption": "1,070,003 sounds in one library. Hear them before you want them.\n\nPreviews are open, downloads come later: thecapitaltea.ca/samples\n\n#ottawamusic #613 #producer #dubstep #riddim"
-  },
-  {
-   "slot": "2027-01-01 12:00",
-   "order": 1,
-   "id": "m-pharaoh",
-   "account": "17841425199455111",
-   "account_name": "hersky.store",
-   "type": "reel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-pharaoh.mp4"
-   ],
-   "caption": "Pharaoh, the backpack. US$64.99. What goes in it first?\n\nMade to order. US$5.95 flat shipping in Canada and the US, free over US$75.\nSpin it in 3D: hersky.info/merch\n\n#ravewear #festivalfashion #hersky #riddim #edm"
   },
   {
    "slot": "2027-01-01 12:00",
@@ -243,18 +165,6 @@
   },
   {
    "slot": "2027-01-02 12:00",
-   "order": 1,
-   "id": "m-watch",
-   "account": "17841425199455111",
-   "account_name": "hersky.store",
-   "type": "reel",
-   "media": [
-    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/m-watch.mp4"
-   ],
-   "caption": "Watchers, the weekender duffle. US$109.99. It's looking at you too.\n\nMade to order. US$5.95 flat shipping in Canada and the US, free over US$75.\nSpin it in 3D: hersky.info/merch\n\n#ravewear #festivalfashion #hersky #riddim #edm"
-  },
-  {
-   "slot": "2027-01-02 12:00",
    "order": 2,
    "id": "s11-plans",
    "account": "17841480864331628",
@@ -263,6 +173,1347 @@
    "media": [
     "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/s11-plans.jpg"
    ]
+  },
+  {
+   "slot": "2026-12-27 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop02-video",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/reel02.mp4"
+   ],
+   "caption": "Dark arts: 10 pieces, and the idea behind each one.\n\n1. Reaper, US$84.99\n2. Widow, US$64.99\n3. Plague Doctor, US$54.99\n4. Kraken, US$60.99\n5. Reaper, US$54.99\n6. Death Moth, US$52.99\n7. Last Card, US$37.99\n8. Hydra, US$64.99\n9. Scorpion, US$84.99\n10. Bone Yard Pin Set, US$17.99\n\nPrice sheet: 2 pieces 5% off, 3 are 7%, 4 are 10%, 5 or more 15%. Mix anything.\nWhere: hersky.info/merch\nMade to order. US$5.95 shipping in Canada and the US, free over US$75.\n\nWhich number are you taking?\n\n#hersky #ravewear #festivalfashion #riddim",
+   "ai": true
+  },
+  {
+   "slot": "2026-12-27 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop02-01",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/02-01.jpg"
+   ],
+   "caption": "The reaper wearing our circuit crown. He's not here for you, he's here for the drop.\n\nReaper, washed heavy hoodie. US$84.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2026-12-27 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop02-02",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/02-02.jpg"
+   ],
+   "caption": "A widow spider spun around the face, web running right out to the sleeves.\n\nWidow, all-over hockey jersey. US$64.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #hockeyjersey #festivalfashion"
+  },
+  {
+   "slot": "2026-12-28 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop02-03",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/02-03.jpg"
+   ],
+   "caption": "A plague doctor mask in old brass. The original festival dust mask.\n\nPlague Doctor, colour pullover hoodie. US$54.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2026-12-28 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop02-04",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/02-04.jpg"
+   ],
+   "caption": "Something huge coming up from the deep, tentacles first. Named for that sub bass feeling.\n\nKraken, oversized crew. US$60.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2026-12-28 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop02-05",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/02-05.jpg"
+   ],
+   "caption": "The reaper again, edge to edge on a heavy basketball jersey.\n\nReaper, heavy basketball jersey. US$54.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #basketballjersey #festivalfashion"
+  },
+  {
+   "slot": "2026-12-29 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop02-06",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/02-06.jpg"
+   ],
+   "caption": "A death's head moth, always flying at the brightest light in the room. Relatable.\n\nDeath Moth, heavyweight hoodie. US$52.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2026-12-29 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop02-07",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/02-07.jpg"
+   ],
+   "caption": "The last card in the deck. Drawn like a tarot card you'd rather not pull.\n\nLast Card, heavyweight tee. US$37.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2026-12-29 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop02-08",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/02-08.jpg"
+   ],
+   "caption": "Cut off one head, two more show up. A good bag for people who never leave early.\n\nHydra, backpack. US$64.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #festivalbag #festivalfashion"
+  },
+  {
+   "slot": "2026-12-30 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop02-09",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/02-09.jpg"
+   ],
+   "caption": "A scorpion glowing like coals. Small animal, big warning.\n\nScorpion, washed heavy hoodie. US$84.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2026-12-30 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop02-10",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/02-10.jpg"
+   ],
+   "caption": "Five bone designs on five pins. The quickest way to ruin a clean denim jacket.\n\nBone Yard Pin Set, set of 5 pin buttons. US$17.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #enamelpins #festivalfashion"
+  },
+  {
+   "slot": "2026-12-30 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop01-video",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/reel01.mp4"
+   ],
+   "caption": "Holiday drop: 10 pieces, and the idea behind each one.\n\n1. Countdown 2027, US$60.99\n2. Lights Out, US$54.99\n3. Deep Freeze, US$26.99\n4. Heartwired, US$54.99\n5. Deep Freeze, US$84.99\n6. Fire Goat, US$52.99\n7. Heartwired, US$37.99\n8. Countdown 2027, US$7.99\n9. Lights Out, US$68.99\n10. Fire Goat, US$15.99\n\nPrice sheet: 2 pieces 5% off, 3 are 7%, 4 are 10%, 5 or more 15%. Mix anything.\nWhere: hersky.info/merch\nMade to order. US$5.95 shipping in Canada and the US, free over US$75.\n\nWhich number are you taking?\n\n#hersky #ravewear #festivalfashion #riddim",
+   "ai": true,
+   "hold": true
+  },
+  {
+   "slot": "2026-12-31 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop01-01",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/01-01.jpg"
+   ],
+   "caption": "Midnight on the thirty first. The face goes off like the first firework of 2027.\n\nCountdown 2027, oversized crew. US$60.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #newyears #2027",
+   "hold": true
+  },
+  {
+   "slot": "2026-12-31 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop01-02",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/01-02.jpg"
+   ],
+   "caption": "Antlers wrapped in tangled Christmas lights, because somebody always has to untangle them.\n\nLights Out, colour pullover hoodie. US$54.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #embroidery #christmas",
+   "hold": true
+  },
+  {
+   "slot": "2026-12-31 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop01-03",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/01-03.jpg"
+   ],
+   "caption": "A snowflake with a face frozen inside it. Made for minus thirty in the parking lot.\n\nDeep Freeze, cuffed beanie. US$26.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #beanie #winterstyle",
+   "hold": true
+  },
+  {
+   "slot": "2027-01-01 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop01-04",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/01-04.jpg"
+   ],
+   "caption": "A heart that runs on circuits. Valentine's, for people who met at the rail.\n\nHeartwired, colour pullover hoodie. US$54.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #valentinesday",
+   "hold": true
+  },
+  {
+   "slot": "2027-01-01 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop01-05",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/01-05.jpg"
+   ],
+   "caption": "Same frozen face, stitched big, on a washed heavy hoodie. Icicles and all.\n\nDeep Freeze, washed heavy hoodie. US$84.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #winterstyle",
+   "hold": true
+  },
+  {
+   "slot": "2027-01-01 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop01-06",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/01-06.jpg"
+   ],
+   "caption": "Lunar New Year lands February sixth, the year of the Fire Goat. So the face grew gold horns.\n\nFire Goat, heavyweight hoodie. US$52.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #embroidery #lunarnewyear #yearofthegoat",
+   "hold": true
+  },
+  {
+   "slot": "2027-01-02 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop01-07",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/01-07.jpg"
+   ],
+   "caption": "The darker Valentine. Black heart, red wiring, nobody's chocolates.\n\nHeartwired, heavyweight tee. US$37.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #valentinesday",
+   "hold": true
+  },
+  {
+   "slot": "2027-01-02 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop01-08",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/01-08.jpg"
+   ],
+   "caption": "The countdown logo as a holographic sticker. It throws light like the real thing.\n\nCountdown 2027, holographic sticker. US$7.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #stickers #newyears #2027",
+   "hold": true
+  },
+  {
+   "slot": "2027-01-02 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop01-09",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/01-09.jpg"
+   ],
+   "caption": "The antlers again, small on the chest. A Christmas sweater you can wear in January.\n\nLights Out, heavyweight zip hoodie. US$68.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #christmas",
+   "hold": true
+  },
+  {
+   "slot": "2027-01-03 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop01-10",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/01-10.jpg"
+   ],
+   "caption": "The Fire Goat as a round patch, framed like a lucky gold coin.\n\nFire Goat, round patch. US$15.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #patches #lunarnewyear #yearofthegoat",
+   "hold": true
+  },
+  {
+   "slot": "2027-01-03 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop03-video",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/reel03.mp4"
+   ],
+   "caption": "Sound system: 10 pieces, and the idea behind each one.\n\n1. Speaker Stack, US$54.99\n2. On Wax, US$37.99\n3. Boombox, US$32.99\n4. Equalizer, US$60.99\n5. Headliner, US$84.99\n6. Gain, US$26.99\n7. Mixtape, US$68.99\n8. Bass Drop, US$52.99\n9. Keys, US$28.99\n10. Neon Circuit, US$54.99\n\nPrice sheet: 2 pieces 5% off, 3 are 7%, 4 are 10%, 5 or more 15%. Mix anything.\nWhere: hersky.info/merch\nMade to order. US$5.95 shipping in Canada and the US, free over US$75.\n\nWhich number are you taking?\n\n#hersky #ravewear #festivalfashion #riddim",
+   "ai": true
+  },
+  {
+   "slot": "2027-01-03 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop03-01",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/03-01.jpg"
+   ],
+   "caption": "A speaker stack that's been running so hot it glows.\n\nSpeaker Stack, colour pullover hoodie. US$54.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-04 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop03-02",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/03-02.jpg"
+   ],
+   "caption": "A record, with the face where the label goes. On wax, literally.\n\nOn Wax, heavyweight tee. US$37.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-04 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop03-03",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/03-03.jpg"
+   ],
+   "caption": "The boombox. Nineteen eighties shoulder, twenty twenty seven volume.\n\nBoombox, classic snapback. US$32.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #snapback #festivalfashion"
+  },
+  {
+   "slot": "2027-01-04 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop03-04",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/03-04.jpg"
+   ],
+   "caption": "An equalizer frozen halfway through the drop, every bar in the red.\n\nEqualizer, oversized crew. US$60.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-05 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop03-05",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/03-05.jpg"
+   ],
+   "caption": "The face with headphones on. Everybody's favourite DJ pose, one ear off.\n\nHeadliner, washed heavy hoodie. US$84.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-05 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop03-06",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/03-06.jpg"
+   ],
+   "caption": "A gain knob, turned further than it should be. We've all met that DJ.\n\nGain, cuffed beanie. US$26.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #beanie #festivalfashion"
+  },
+  {
+   "slot": "2027-01-05 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop03-07",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/03-07.jpg"
+   ],
+   "caption": "A mixtape, for anyone who ever fixed one with a pencil.\n\nMixtape, heavyweight zip hoodie. US$68.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-06 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop03-08",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/03-08.jpg"
+   ],
+   "caption": "A bass drop drawn as a shockwave you can actually wear.\n\nBass Drop, heavyweight hoodie. US$52.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-06 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop03-09",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/03-09.jpg"
+   ],
+   "caption": "Our name spelled on piano keys. Black keys, white keys, one hat.\n\nKeys, retro trucker hat. US$28.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #truckerhat #festivalfashion"
+  },
+  {
+   "slot": "2027-01-06 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop03-10",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/03-10.jpg"
+   ],
+   "caption": "Neon circuit board, edge to edge. What the inside of a mixer feels like at two a.m.\n\nNeon Circuit, heavy basketball jersey. US$54.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #basketballjersey #festivalfashion"
+  },
+  {
+   "slot": "2027-01-07 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop04-video",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/reel04.mp4"
+   ],
+   "caption": "Bags and festival gear: 10 pieces, and the idea behind each one.\n\n1. Hellborn, US$109.99\n2. Pharaoh, US$44.99\n3. Stained Glass, US$34.99\n4. Death Cap, US$22.99\n5. Prism, US$44.99\n6. Thunderhead, US$64.99\n7. Ossuary, US$22.99\n8. Swarm, US$32.99\n9. Frostbite, US$109.99\n10. Blood Eclipse, US$44.99\n\nPrice sheet: 2 pieces 5% off, 3 are 7%, 4 are 10%, 5 or more 15%. Mix anything.\nWhere: hersky.info/merch\nMade to order. US$5.95 shipping in Canada and the US, free over US$75.\n\nWhich number are you taking?\n\n#hersky #ravewear #festivalfashion #riddim",
+   "ai": true
+  },
+  {
+   "slot": "2027-01-07 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop04-01",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/04-01.jpg"
+   ],
+   "caption": "Lava cracks and horns on a full size weekender. Easy to spot on a tent field.\n\nHellborn, weekender duffle. US$109.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #festivalbag #festivalfashion"
+  },
+  {
+   "slot": "2027-01-07 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop04-02",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/04-02.jpg"
+   ],
+   "caption": "Gold, sand and a pharaoh's face, so your friends can find you from the back.\n\nPharaoh, festival flag. US$44.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #festivalflag #festivalfashion"
+  },
+  {
+   "slot": "2027-01-08 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop04-03",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/04-03.jpg"
+   ],
+   "caption": "A cathedral window, cut up and put on a tote bag.\n\nStained Glass, tote bag. US$34.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #totebag #festivalfashion"
+  },
+  {
+   "slot": "2027-01-08 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop04-04",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/04-04.jpg"
+   ],
+   "caption": "Glowing mushrooms, all over. The bandana that looks like the forest stage.\n\nDeath Cap, festival bandana. US$22.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #bandana #festivalfashion"
+  },
+  {
+   "slot": "2027-01-08 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop04-05",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/04-05.jpg"
+   ],
+   "caption": "Light through a prism, split into every colour, wrapped around your waist.\n\nPrism, fanny pack. US$44.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #fannypack #festivalfashion"
+  },
+  {
+   "slot": "2027-01-09 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop04-06",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/04-06.jpg"
+   ],
+   "caption": "A thunderhead rolling in. It's a joke about every outdoor festival ever.\n\nThunderhead, backpack. US$64.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #festivalbag #festivalfashion"
+  },
+  {
+   "slot": "2027-01-09 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop04-07",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/04-07.jpg"
+   ],
+   "caption": "A wall of bones for your face. Keeps the dust out, starts conversations.\n\nOssuary, dust-mask neck gaiter. US$22.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #festivalgear #festivalfashion"
+  },
+  {
+   "slot": "2027-01-09 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop04-08",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/04-08.jpg"
+   ],
+   "caption": "Bugs, wires and a glowing face. The drawstring bag nobody will borrow.\n\nSwarm, drawstring bag. US$32.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #festivalbag #festivalfashion"
+  },
+  {
+   "slot": "2027-01-10 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop04-09",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/04-09.jpg"
+   ],
+   "caption": "Cracked ice from end to end. The cool half of the Hellborn duffle.\n\nFrostbite, weekender duffle. US$109.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #festivalbag #festivalfashion"
+  },
+  {
+   "slot": "2027-01-10 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop04-10",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/04-10.jpg"
+   ],
+   "caption": "A blood eclipse, ring of fire and all, on a flag big enough to block one.\n\nBlood Eclipse, festival flag. US$44.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #festivalflag #festivalfashion"
+  },
+  {
+   "slot": "2027-01-10 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop05-video",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/reel05.mp4"
+   ],
+   "caption": "Colour: 10 pieces, and the idea behind each one.\n\n1. Meltdown, US$54.99\n2. Vortex, US$84.99\n3. Kaleidoscope, US$37.99\n4. Morph, US$60.99\n5. Prism, US$64.99\n6. Nine Lives, US$28.99\n7. Two Minds, US$54.99\n8. Low Poly, US$52.99\n9. Afterglow, US$84.99\n10. Sunset Grid, US$34.99\n\nPrice sheet: 2 pieces 5% off, 3 are 7%, 4 are 10%, 5 or more 15%. Mix anything.\nWhere: hersky.info/merch\nMade to order. US$5.95 shipping in Canada and the US, free over US$75.\n\nWhich number are you taking?\n\n#hersky #ravewear #festivalfashion #riddim",
+   "ai": true
+  },
+  {
+   "slot": "2027-01-11 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop05-01",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/05-01.jpg"
+   ],
+   "caption": "The face melting like a popsicle in July. Rave colours, no freezer.\n\nMeltdown, colour pullover hoodie. US$54.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-11 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop05-02",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/05-02.jpg"
+   ],
+   "caption": "Two heat colours chasing each other down a drain.\n\nVortex, washed heavy hoodie. US$84.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-11 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop05-03",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/05-03.jpg"
+   ],
+   "caption": "The logo through a kaleidoscope, until it turns into a pattern of itself.\n\nKaleidoscope, heavyweight tee. US$37.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-12 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop05-04",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/05-04.jpg"
+   ],
+   "caption": "One face sliding through the whole spectrum.\n\nMorph, oversized crew. US$60.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-12 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop05-05",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/05-05.jpg"
+   ],
+   "caption": "White light goes in, every colour comes out. On a hockey jersey.\n\nPrism, all-over hockey jersey. US$64.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #hockeyjersey #festivalfashion"
+  },
+  {
+   "slot": "2027-01-12 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop05-06",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/05-06.jpg"
+   ],
+   "caption": "Nine tiny faces in nine colours, like a pop art print on a bucket hat.\n\nNine Lives, bucket hat. US$28.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #buckethat #festivalfashion"
+  },
+  {
+   "slot": "2027-01-13 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop05-07",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/05-07.jpg"
+   ],
+   "caption": "Two minds, one face. Half of you wants to go home, half of you doesn't.\n\nTwo Minds, colour pullover hoodie. US$54.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-13 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop05-08",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/05-08.jpg"
+   ],
+   "caption": "The face rebuilt from flat triangles, like an old video game loading in.\n\nLow Poly, heavyweight hoodie. US$52.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-13 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop05-09",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/05-09.jpg"
+   ],
+   "caption": "The colours left in your eyes after the lasers shut off.\n\nAfterglow, washed heavy hoodie. US$84.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-14 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop05-10",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/05-10.jpg"
+   ],
+   "caption": "A sunset grid out of an eighties arcade, on a bag for your groceries.\n\nSunset Grid, tote bag. US$34.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #totebag #festivalfashion"
+  },
+  {
+   "slot": "2027-01-14 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop06-video",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/reel06.mp4"
+   ],
+   "caption": "Hats and small stuff: 10 pieces, and the idea behind each one.\n\n1. Pit Crew, US$32.99\n2. Block Party, US$26.99\n3. Caution Tape, US$28.99\n4. Shockwave, US$32.99\n5. Top Speed, US$32.99\n6. Flag, US$26.99\n7. Watching, US$7.99\n8. Starburst, US$15.99\n9. Rave Pin Set, US$17.99\n10. Loud City, US$28.99\n\nPrice sheet: 2 pieces 5% off, 3 are 7%, 4 are 10%, 5 or more 15%. Mix anything.\nWhere: hersky.info/merch\nMade to order. US$5.95 shipping in Canada and the US, free over US$75.\n\nWhich number are you taking?\n\n#hersky #ravewear #festivalfashion #riddim",
+   "ai": true
+  },
+  {
+   "slot": "2027-01-14 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop06-01",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/06-01.jpg"
+   ],
+   "caption": "Built like a pit crew badge. Fast, oval and a little too bright.\n\nPit Crew, classic snapback. US$32.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #snapback #festivalfashion"
+  },
+  {
+   "slot": "2027-01-15 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop06-02",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/06-02.jpg"
+   ],
+   "caption": "Our name cut from ice blocks, stitched on the cuff.\n\nBlock Party, cuffed beanie. US$26.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #beanie #festivalfashion"
+  },
+  {
+   "slot": "2027-01-15 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop06-03",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/06-03.jpg"
+   ],
+   "caption": "Caution tape. Wrapped across the front as fair warning.\n\nCaution Tape, retro trucker hat. US$28.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #truckerhat #festivalfashion"
+  },
+  {
+   "slot": "2027-01-15 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop06-04",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/06-04.jpg"
+   ],
+   "caption": "The wordmark, hit by a shockwave and still readable. Mostly.\n\nShockwave, classic snapback. US$32.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #snapback #festivalfashion"
+  },
+  {
+   "slot": "2027-01-16 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop06-05",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/06-05.jpg"
+   ],
+   "caption": "Speed lines off an old race car. For the friend who's always first at the rail.\n\nTop Speed, classic snapback. US$32.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #snapback #festivalfashion"
+  },
+  {
+   "slot": "2027-01-16 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop06-06",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/06-06.jpg"
+   ],
+   "caption": "Our own little flag. No country, just a dance floor.\n\nFlag, cuffed beanie. US$26.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #beanie #festivalfashion"
+  },
+  {
+   "slot": "2027-01-16 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop06-07",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/06-07.jpg"
+   ],
+   "caption": "The name with an eye in it, always watching. On holographic vinyl.\n\nWatching, holographic sticker. US$7.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #stickers #festivalfashion"
+  },
+  {
+   "slot": "2027-01-17 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop06-08",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/06-08.jpg"
+   ],
+   "caption": "A starburst off an old candy wrapper, with the face as the flavour.\n\nStarburst, square patch. US$15.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #patches #festivalfashion"
+  },
+  {
+   "slot": "2027-01-17 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop06-09",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/06-09.jpg"
+   ],
+   "caption": "Five pins in rave colours. Trade four, keep one.\n\nRave Pin Set, set of 5 pin buttons. US$17.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #enamelpins #festivalfashion"
+  },
+  {
+   "slot": "2027-01-17 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop06-10",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/06-10.jpg"
+   ],
+   "caption": "A skyline made of sound bars. Loud City, population everybody.\n\nLoud City, retro trucker hat. US$28.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #truckerhat #festivalfashion"
+  },
+  {
+   "slot": "2027-01-18 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop07-video",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/reel07.mp4"
+   ],
+   "caption": "Jerseys, plus a little luck: 10 pieces, and the idea behind each one.\n\n1. Lucky Four, US$52.99\n2. Serpent, US$64.99\n3. Stained Glass, US$54.99\n4. Thunderhead, US$64.99\n5. Lucky Four, US$37.99\n6. Night Flight, US$54.99\n7. Constellation, US$64.99\n8. Thorns, US$54.99\n9. Sunset Grid, US$64.99\n10. Frostbite, US$54.99\n\nPrice sheet: 2 pieces 5% off, 3 are 7%, 4 are 10%, 5 or more 15%. Mix anything.\nWhere: hersky.info/merch\nMade to order. US$5.95 shipping in Canada and the US, free over US$75.\n\nWhich number are you taking?\n\n#hersky #ravewear #festivalfashion #riddim",
+   "ai": true
+  },
+  {
+   "slot": "2027-01-18 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop07-01",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/07-01.jpg"
+   ],
+   "caption": "A four leaf clover with the face in the middle. Two months early, because made to order takes time.\n\nLucky Four, heavyweight hoodie. US$52.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #embroidery #stpatricksday"
+  },
+  {
+   "slot": "2027-01-18 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop07-02",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/07-02.jpg"
+   ],
+   "caption": "One long snake, wrapped around the whole jersey until it finds the face.\n\nSerpent, all-over hockey jersey. US$64.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #hockeyjersey #festivalfashion"
+  },
+  {
+   "slot": "2027-01-19 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop07-03",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/07-03.jpg"
+   ],
+   "caption": "Stained glass on a basketball jersey. Church league, technically.\n\nStained Glass, heavy basketball jersey. US$54.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #basketballjersey #festivalfashion"
+  },
+  {
+   "slot": "2027-01-19 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop07-04",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/07-04.jpg"
+   ],
+   "caption": "Lightning over a dark sky. The jersey version of a weather delay.\n\nThunderhead, all-over hockey jersey. US$64.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #hockeyjersey #festivalfashion"
+  },
+  {
+   "slot": "2027-01-19 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop07-05",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/07-05.jpg"
+   ],
+   "caption": "The lucky clover, small on a heavy tee. Green enough that nobody pinches you.\n\nLucky Four, heavyweight tee. US$37.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #embroidery #stpatricksday"
+  },
+  {
+   "slot": "2027-01-20 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop07-06",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/07-06.jpg"
+   ],
+   "caption": "Bat wings opening behind the face. Named for the drive home at four a.m.\n\nNight Flight, heavy basketball jersey. US$54.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #basketballjersey #festivalfashion"
+  },
+  {
+   "slot": "2027-01-20 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop07-07",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/07-07.jpg"
+   ],
+   "caption": "The face drawn as a constellation. Look up from the campground and you'll get it.\n\nConstellation, all-over hockey jersey. US$64.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #hockeyjersey #festivalfashion"
+  },
+  {
+   "slot": "2027-01-20 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop07-08",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/07-08.jpg"
+   ],
+   "caption": "Roses and thorns, red on black. Pretty until you get close.\n\nThorns, heavy basketball jersey. US$54.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #basketballjersey #festivalfashion"
+  },
+  {
+   "slot": "2027-01-21 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop07-09",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/07-09.jpg"
+   ],
+   "caption": "An eighties sunset with a grid running straight at you.\n\nSunset Grid, all-over hockey jersey. US$64.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #hockeyjersey #festivalfashion"
+  },
+  {
+   "slot": "2027-01-21 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop07-10",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/07-10.jpg"
+   ],
+   "caption": "Frost creeping in from the edges, on the one jersey made for sweating.\n\nFrostbite, heavy basketball jersey. US$54.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #basketballjersey #festivalfashion"
+  },
+  {
+   "slot": "2027-01-21 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop08-video",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/reel08.mp4"
+   ],
+   "caption": "Eyes and faces: 10 pieces, and the idea behind each one.\n\n1. The Mask, US$54.99\n2. Eye Coin, US$60.99\n3. Three Headed, US$84.99\n4. North Star, US$37.99\n5. Pinwheel, US$26.99\n6. Half Dead, US$52.99\n7. Night Watch, US$68.99\n8. Face Card, US$84.99\n9. Diamond Eye, US$32.99\n10. Watchers, US$64.99\n\nPrice sheet: 2 pieces 5% off, 3 are 7%, 4 are 10%, 5 or more 15%. Mix anything.\nWhere: hersky.info/merch\nMade to order. US$5.95 shipping in Canada and the US, free over US$75.\n\nWhich number are you taking?\n\n#hersky #ravewear #festivalfashion #riddim",
+   "ai": true
+  },
+  {
+   "slot": "2027-01-22 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop08-01",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/08-01.jpg"
+   ],
+   "caption": "The face taken off and held up like a theatre mask.\n\nThe Mask, colour pullover hoodie. US$54.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-22 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop08-02",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/08-02.jpg"
+   ],
+   "caption": "An eye on a coin. Heads it sees you, tails it still sees you.\n\nEye Coin, oversized crew. US$60.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-22 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop08-03",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/08-03.jpg"
+   ],
+   "caption": "Three heads, one crown. Every group chat has one of these.\n\nThree Headed, washed heavy hoodie. US$84.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-23 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop08-04",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/08-04.jpg"
+   ],
+   "caption": "An eight point star with an eye in it. Our version of finding north.\n\nNorth Star, heavyweight tee. US$37.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-23 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop08-05",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/08-05.jpg"
+   ],
+   "caption": "A pinwheel spinning around one still eye.\n\nPinwheel, cuffed beanie. US$26.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #beanie #festivalfashion"
+  },
+  {
+   "slot": "2027-01-23 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop08-06",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/08-06.jpg"
+   ],
+   "caption": "Half face, half skull. Sunday morning, basically.\n\nHalf Dead, heavyweight hoodie. US$52.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-24 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop08-07",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/08-07.jpg"
+   ],
+   "caption": "A night watch moon with one eye open.\n\nNight Watch, heavyweight zip hoodie. US$68.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-24 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop08-08",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/08-08.jpg"
+   ],
+   "caption": "The face as a playing card. Right way up both ways.\n\nFace Card, washed heavy hoodie. US$84.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-24 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop08-09",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/08-09.jpg"
+   ],
+   "caption": "An eye set in a cut diamond.\n\nDiamond Eye, classic snapback. US$32.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #snapback #festivalfashion"
+  },
+  {
+   "slot": "2027-01-25 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop08-10",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/08-10.jpg"
+   ],
+   "caption": "Dozens of eyes, all over the jersey. Wear it if you like being looked at.\n\nWatchers, all-over hockey jersey. US$64.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #hockeyjersey #festivalfashion"
+  },
+  {
+   "slot": "2027-01-25 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop09-video",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/reel09.mp4"
+   ],
+   "caption": "Street marks: 10 pieces, and the idea behind each one.\n\n1. Varsity, US$54.99\n2. Postage, US$60.99\n3. Brick Wall, US$84.99\n4. Road Sign, US$37.99\n5. Seventies, US$28.99\n6. Checkered, US$52.99\n7. Bandana, US$68.99\n8. Three Bar, US$32.99\n9. Barcode, US$54.99\n10. Block Build, US$34.99\n\nPrice sheet: 2 pieces 5% off, 3 are 7%, 4 are 10%, 5 or more 15%. Mix anything.\nWhere: hersky.info/merch\nMade to order. US$5.95 shipping in Canada and the US, free over US$75.\n\nWhich number are you taking?\n\n#hersky #ravewear #festivalfashion #riddim",
+   "ai": true
+  },
+  {
+   "slot": "2027-01-25 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop09-01",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/09-01.jpg"
+   ],
+   "caption": "A varsity letter jacket, for a school that only runs after dark.\n\nVarsity, colour pullover hoodie. US$54.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-26 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop09-02",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/09-02.jpg"
+   ],
+   "caption": "A postage stamp. Mail yourself to a festival.\n\nPostage, oversized crew. US$60.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-26 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop09-03",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/09-03.jpg"
+   ],
+   "caption": "The name painted on a brick wall, bricks and all.\n\nBrick Wall, washed heavy hoodie. US$84.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-26 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop09-04",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/09-04.jpg"
+   ],
+   "caption": "A road sign with one destination on it.\n\nRoad Sign, heavyweight tee. US$37.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-27 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop09-05",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/09-05.jpg"
+   ],
+   "caption": "Seventies stripes, straight off an old van.\n\nSeventies, retro trucker hat. US$28.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #truckerhat #festivalfashion"
+  },
+  {
+   "slot": "2027-01-27 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop09-06",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/09-06.jpg"
+   ],
+   "caption": "A checkered flag bending like it's underwater.\n\nCheckered, heavyweight hoodie. US$52.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-27 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop09-07",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/09-07.jpg"
+   ],
+   "caption": "A folded bandana print, tucked onto the chest.\n\nBandana, heavyweight zip hoodie. US$68.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-28 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop09-08",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/09-08.jpg"
+   ],
+   "caption": "Three bars, one name. The simplest thing we make.\n\nThree Bar, classic snapback. US$32.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #snapback #festivalfashion"
+  },
+  {
+   "slot": "2027-01-28 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop09-09",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/09-09.jpg"
+   ],
+   "caption": "A barcode that scans as Hersky, at least in our heads.\n\nBarcode, colour pullover hoodie. US$54.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-28 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop09-10",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/09-10.jpg"
+   ],
+   "caption": "The logo built from toy blocks, on a bag for the other toys.\n\nBlock Build, tote bag. US$34.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #totebag #festivalfashion"
+  },
+  {
+   "slot": "2027-01-29 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop10-video",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/reel10.mp4"
+   ],
+   "caption": "Spring early: 10 pieces, and the idea behind each one.\n\n1. Hatched, US$54.99\n2. Hatched, US$37.99\n3. Hatched, US$15.99\n4. Hive, US$28.99\n5. Mandala, US$84.99\n6. Ember, US$22.99\n7. Palm Reader, US$60.99\n8. Neon Circuit, US$44.99\n9. Toxic Drip, US$54.99\n10. High Tide, US$26.99\n\nPrice sheet: 2 pieces 5% off, 3 are 7%, 4 are 10%, 5 or more 15%. Mix anything.\nWhere: hersky.info/merch\nMade to order. US$5.95 shipping in Canada and the US, free over US$75.\n\nWhich number are you taking?\n\n#hersky #ravewear #festivalfashion #riddim",
+   "ai": true
+  },
+  {
+   "slot": "2027-01-29 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop10-01",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/10-01.jpg"
+   ],
+   "caption": "An Easter egg cracking open, with the face looking out.\n\nHatched, colour pullover hoodie. US$54.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #easter"
+  },
+  {
+   "slot": "2027-01-29 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop10-02",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/10-02.jpg"
+   ],
+   "caption": "The same egg, small on a heavy tee. No hiding it.\n\nHatched, heavyweight tee. US$37.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #embroidery #easter"
+  },
+  {
+   "slot": "2027-01-30 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop10-03",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/10-03.jpg"
+   ],
+   "caption": "The egg as a patch. Hide this one instead of chocolate.\n\nHatched, round patch. US$15.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #patches #easter"
+  },
+  {
+   "slot": "2027-01-30 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop10-04",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/10-04.jpg"
+   ],
+   "caption": "A honeycomb with something golden in the middle.\n\nHive, bucket hat. US$28.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #buckethat #festivalfashion"
+  },
+  {
+   "slot": "2027-01-30 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop10-05",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/10-05.jpg"
+   ],
+   "caption": "The face repeated around a circle until it goes quiet.\n\nMandala, washed heavy hoodie. US$84.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-31 12:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop10-06",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/10-06.jpg"
+   ],
+   "caption": "Sparks off a bonfire, printed right to the edges.\n\nEmber, festival bandana. US$22.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #bandana #festivalfashion"
+  },
+  {
+   "slot": "2027-01-31 12:00",
+   "order": 2,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop10-07",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/10-07.jpg"
+   ],
+   "caption": "A palm reader's hand with an eye in it. It says you're going to a festival.\n\nPalm Reader, oversized crew. US$60.99.\nUS$5.95 shipping, free over US$75.\nhersky.info/merch\n\n#hersky #ravewear #embroidery #festivalfashion"
+  },
+  {
+   "slot": "2027-01-31 18:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop10-08",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/10-08.jpg"
+   ],
+   "caption": "A glowing circuit board that holds your keys.\n\nNeon Circuit, fanny pack. US$44.99.\nMade to order. Canada and the US.\nhersky.info/merch\n\n#hersky #ravewear #fannypack #festivalfashion"
+  },
+  {
+   "slot": "2027-01-31 18:00",
+   "order": 2,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop10-09",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/10-09.jpg"
+   ],
+   "caption": "Green drip down a black jersey, like the paint never dried.\n\nToxic Drip, heavy basketball jersey. US$54.99.\n2 pieces is 5% off, 5 or more is 15% off. Mix anything.\nhersky.info/merch\n\n#hersky #ravewear #basketballjersey #festivalfashion"
+  },
+  {
+   "slot": "2027-01-31 21:00",
+   "order": 1,
+   "account": "17841425199455111",
+   "account_name": "hersky.store",
+   "id": "drop10-10",
+   "type": "image",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/brands/drop/10-10.jpg"
+   ],
+   "caption": "High tide on a cuff. For the beach shows that get cold.\n\nHigh Tide, cuffed beanie. US$26.99.\nSpin it in 3D before you buy it: hersky.info/merch\n\n#hersky #ravewear #beanie #festivalfashion"
   }
  ]
 }
