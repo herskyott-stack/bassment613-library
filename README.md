@@ -7,3 +7,5 @@ Dec 26: the owner asked for more Reels and short videos. When refilling, make mo
 `song-youtube.json` holds texts for the song videos on YouTube. Not approved yet, so nothing posts from it.
 
 Dec 28 refill (Dec 30 to Jan 1): `les-*` are DJ lessons you can hear, `toy-*` are the new HERSKY Rack noise toys with their real sound. From Jan 2 only the `song-` and `grime-` Reels are queued (2 a day) until the next refill.
+
+Dec 28: `bl-*` are HERSKY Backline (piano app) videos the owner asked for. Reels Jan 2 to 6 at 15:00, YouTube Jan 7 and Jan 12 to 15. Keep them when refilling.
