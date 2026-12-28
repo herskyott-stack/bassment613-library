@@ -9,3 +9,5 @@ Dec 26: the owner asked for more Reels and short videos. When refilling, make mo
 Dec 28 refill (Dec 30 to Jan 1): `les-*` are DJ lessons you can hear, `toy-*` are the new HERSKY Rack noise toys with their real sound. From Jan 2 only the `song-` and `grime-` Reels are queued (2 a day) until the next refill.
 
 Dec 28: `bl-*` are HERSKY Backline (piano app) videos the owner asked for. Reels Dec 28 to Jan 1 at 17:00 (order 4), YouTube Jan 7 and Jan 12 to 15. Keep them when refilling.
+
+Items whose id starts with `wed-` (from Dec 29, order 4, 18:00) are the 3D wedding app videos the owner approved on Dec 28. Keep them when refilling or rebuilding queue.json.
