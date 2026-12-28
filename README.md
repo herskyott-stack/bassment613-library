@@ -4,8 +4,8 @@ Items whose id starts with `grime-` or `song-` (from Dec 27, order 4) were asked
 
 Dec 26: the owner asked for more Reels and short videos. When refilling, make most feed posts Reels (short tips and how-tos first, his best Reel is one) and use fewer carousels. Keep it to 13 Reels a day. Carousels moved to Dec 30 to Jan 1 can stay or be shifted. Don't reuse `vid/pass.mp4` or `vid/vjapp.mp4`: they show the old $9 Pass price (now $39.99).
 
-`song-youtube.json` holds texts for the song videos on YouTube. Not approved yet, so nothing posts from it.
+`song-youtube.json` holds texts for the song videos on YouTube. Approved by the owner on Dec 28, two a day on YouTube from Jan 11 to Feb 23.
 
 Dec 28 refill (Dec 30 to Jan 1): `les-*` are DJ lessons you can hear, `toy-*` are the new HERSKY Rack noise toys with their real sound. From Jan 2 only the `song-` and `grime-` Reels are queued (2 a day) until the next refill.
 
-Dec 28: `bl-*` are HERSKY Backline (piano app) videos the owner asked for. Reels Jan 2 to 6 at 15:00, YouTube Jan 7 and Jan 12 to 15. Keep them when refilling.
+Dec 28: `bl-*` are HERSKY Backline (piano app) videos the owner asked for. Reels Dec 28 to Jan 1 at 17:00 (order 4), YouTube Jan 7 and Jan 12 to 15. Keep them when refilling.
