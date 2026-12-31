@@ -1260,6 +1260,16 @@
   },
   {
    "slot": "2026-12-31 19:00",
+   "order": 2,
+   "id": "dj-bingo",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/dj-bingo.mp4"
+   ],
+   "caption": "🎱 DJ bingo. Nine things people say at the booth:\n\n1. Can you play something good?\n2. It goes, la la la\n3. It's my birthday!\n4. Turn it up\n5. Turn it down\n6. Can I plug in my phone?\n7. Play it next, we're leaving\n8. Are you the DJ?\n9. Can you hold my drink?\n\nWhich number have you said? 👇\n\n🌐 beatmasterdj.ca\n✉️ Inquiries: hersky.ott@gmail.com\n\n#djlife #djproblems #bingo #ottawadj #hersky"
+  },
+  {
+   "slot": "2026-12-31 19:00",
    "order": 4,
    "id": "grime-glitch-1",
    "type": "reel",
@@ -1337,6 +1347,16 @@
    "caption": "There Is A Ghost In This Reverb\n\nHERSKY Haunt: It sings your notes back. The echoes rot a little more every time they repeat. Turn your sound on for this one.\n\nPrice: $9.99 CAD once. Or every HERSKY app in your browser for $39.99 a month.\nYou get: the browser version (works on phones too) and early Mac and Windows VST3 plugins.\n\nPlay it free first:\n🌐 hersky.info/apps/hersky-haunt\n✉️ hersky.ott@gmail.com\n📞 (613) 837-4488\n\n#reverb #soundscape #dubstep #ambient #hersky"
   },
   {
+   "slot": "2027-01-02 10:00",
+   "order": 2,
+   "id": "tune-moods",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/tune-moods.mp4"
+   ],
+   "caption": "🎂 Happy Birthday, four ways: happy, sad, scary and club. Sound on.\n\nIt's the same tune every time. Happy is in a major key. For sad and scary we lower a couple of notes to make it minor, and club gets a kick on every beat.\n\nWhich one is your birthday: A, B, C or D? 👇\n\n🌐 beatmasterdj.ca\n✉️ Inquiries: hersky.ott@gmail.com\n\n#happybirthday #birthdaysong #musictheory #ottawadj #hersky"
+  },
+  {
    "slot": "2027-01-02 12:00",
    "order": 4,
    "id": "grime-sludge-1",
@@ -1380,6 +1400,26 @@
    "caption": "This Sound Never Stops Falling\n\nHERSKY Corkscrew: The pitch slides down forever and never lands. Flip it and it rises forever. Your build-up called.\n\nPrice: $9.99 CAD once. Or every HERSKY app in your browser for $39.99 a month.\nYou get: the browser version (works on phones too) and early Mac and Windows VST3 plugins.\n\nPlay it free first:\n🌐 hersky.info/apps/hersky-corkscrew\n✉️ hersky.ott@gmail.com\n📞 (613) 837-4488\n\n#riser #experimentalmusic #sounddesign #dubstep #hersky"
   },
   {
+   "slot": "2027-01-02 20:00",
+   "order": 2,
+   "id": "wait-drop",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/wait-drop.mp4"
+   ],
+   "caption": "🎢 Wait for the drop. Sound on.\n\nThe drums speed up, the pitch climbs, and we stop right before the top. Three times, before the real one.\n\nHow many times did we get you? 👇\n\n🌐 beatmasterdj.ca\n✉️ Inquiries: hersky.ott@gmail.com\n\n#dubstep #riddim #waitforthedrop #bassmusic #hersky"
+  },
+  {
+   "slot": "2027-01-03 10:00",
+   "order": 2,
+   "id": "clap-tunnel",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/clap-tunnel.mp4"
+   ],
+   "caption": "🚂 Clap along with the train. When it goes into the tunnel the music stops, and you keep clapping.\n\nThe tunnels are 4, 8 and 12 beats long. The beat comes back the moment you're out, so you'll know right away if you drifted.\n\nWhich tunnel got you: 1, 2 or 3? 👇\n\n🌐 beatmasterdj.ca\n✉️ Inquiries: hersky.ott@gmail.com\n\n#rhythmgame #musicteacher #clapalong #drummer #hersky"
+  },
+  {
    "slot": "2027-01-03 12:00",
    "order": 4,
    "id": "grime-growl-2",
@@ -1418,6 +1458,16 @@
     "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/grime-wubs-2.mp4"
    ],
    "caption": "Stop Drawing LFOs\n\nHERSKY Wubs: Say how many wubs you want: 1, 2, 3, 4, 6 or 8 in each step. Leave some at zero, because silence is half the groove.\n\nPrice: $9.99 CAD once. Or every HERSKY app in your browser for $39.99 a month.\nYou get: the browser version (works on phones too) and early Mac and Windows VST3 plugins.\n\nPlay it free first:\n🌐 hersky.info/apps/hersky-wubs\n✉️ hersky.ott@gmail.com\n📞 (613) 837-4488\n\n#producertips #riddim #wobblebass #lfo #hersky"
+  },
+  {
+   "slot": "2027-01-04 10:00",
+   "order": 2,
+   "id": "bass-iceberg",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/bass-iceberg.mp4"
+   ],
+   "caption": "🧊 Your phone speaker can't play the bass in this song. The bassline sits between 41 and 73 Hz, and most phone speakers fade out well above that.\n\nWe play it two octaves up so you know what to listen for. Then put headphones on and start over.\n\nDid you hear it the first time? 👇\n\n🌐 beatmasterdj.ca\n✉️ Inquiries: hersky.ott@gmail.com\n\n#bassmusic #headphones #musicproducer #sounddesign #hersky"
   },
   {
    "slot": "2027-01-04 12:00",
@@ -1460,6 +1510,16 @@
    "caption": "Your 808 Is Too Polite\n\nHERSKY Sludge: Thick lets phones hear it. Filth puts grit on top. Boom gives it a longer tail. Three knobs, then drums.\n\nPrice: $9.99 CAD once. Or every HERSKY app in your browser for $39.99 a month.\nYou get: the browser version (works on phones too) and early Mac and Windows VST3 plugins.\n\nPlay it free first:\n🌐 hersky.info/apps/hersky-sludge\n✉️ hersky.ott@gmail.com\n📞 (613) 837-4488\n\n#808 #producertips #lowend #beatmaker #hersky"
   },
   {
+   "slot": "2027-01-05 10:00",
+   "order": 2,
+   "id": "sand-notes",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/sand-notes.mp4"
+   ],
+   "caption": "🎵 This is what a note looks like.\n\nPut sand on a metal plate and play it one note. Parts of the plate shake and parts stay still, and the sand ends up on the still parts. Higher notes draw busier patterns.\n\nThey're called Chladni figures, after the physicist who drew them in the 1700s. Ours is a simulation, sped up.\n\nWhich one goes on your wall: A, B, C or D? 👇\n\n🌐 beatmasterdj.ca\n✉️ Inquiries: hersky.ott@gmail.com\n\n#cymatics #physics #sciencereels #musicproducer #hersky"
+  },
+  {
    "slot": "2027-01-05 12:00",
    "order": 4,
    "id": "grime-venom-2",
@@ -1498,6 +1558,16 @@
     "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/grime-glitch-2.mp4"
    ],
    "caption": "Lazy Drum Fills\n\nHERSKY Glitch: Set it to play only on every 4th bar and leave your drums alone. Climb makes the repeats rise right before a drop.\n\nPrice: $9.99 CAD once. Or every HERSKY app in your browser for $39.99 a month.\nYou get: the browser version (works on phones too) and early Mac and Windows VST3 plugins.\n\nPlay it free first:\n🌐 hersky.info/apps/hersky-glitch\n✉️ hersky.ott@gmail.com\n📞 (613) 837-4488\n\n#drumfills #producertips #beatmaker #glitch #hersky"
+  },
+  {
+   "slot": "2027-01-05 20:00",
+   "order": 2,
+   "id": "morse-bass",
+   "type": "reel",
+   "media": [
+    "https://raw.githubusercontent.com/herskyott-stack/bassment613-library/social-media/vid/morse-bass.mp4"
+   ],
+   "caption": "🔦 There's a word hidden in this bassline, in Morse code.\n\nA short wub is a dot. A long wub is a dash. The alphabet is on screen, and the middle part is slowed down so you can write it out.\n\nWhat does it say? 👇\n\n🌐 beatmasterdj.ca\n✉️ Inquiries: hersky.ott@gmail.com\n\n#morsecode #puzzle #dubstep #bassmusic #hersky"
   },
   {
    "slot": "2027-01-06 12:00",

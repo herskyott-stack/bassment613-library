@@ -27,3 +27,6 @@ The owner asked for a steady rate with comments and real clients instead of a po
 - 18:00: weddings, parties, schools and company events.
 - `"collab": ["hersky.ott"]` on a Reel invites @hersky.ott as a collaborator. At most one a week. It shows on that account only if he accepts it in the Instagram app.
 - Every caption still ends with one easy question.
+
+
+Dec 31, noon: the owner said yes to seven more Reels: `dj-bingo` Dec 31 19:00, `tune-moods` Jan 2 10:00, `wait-drop` Jan 2 20:00, `clap-tunnel` Jan 3 10:00, `bass-iceberg` Jan 4 10:00, `sand-notes` Jan 5 10:00, `morse-bass` Jan 5 20:00. Keep them when refilling. He rejected a first "name the genre" quiz because the music was made with synths and did not sound like the real genres: use his own samples for anything that has to sound like a genre.
