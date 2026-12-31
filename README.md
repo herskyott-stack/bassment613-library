@@ -1,4 +1,4 @@
-Social media queue for @beatmasterdj.ca. `queue.json` says what goes out every half hour (Toronto time); `img/` and `vid/` hold the media. Not part of the sound library.
+Social media queue for @beatmasterdj.ca. `queue.json` says what goes out and when (Toronto time); `img/` and `vid/` hold the media. Not part of the sound library.
 
 Items whose id starts with `grime-` or `song-` (from Dec 27, order 4) were asked for by the owner. Keep them when refilling or rebuilding queue.json. `grime-youtube.json` holds the YouTube texts, approved by him on Dec 26, two a day from Dec 31.
 
@@ -16,3 +16,14 @@ Dec 31: the owner said yes to nine wedding Reels. `wed-songqueue`, `wed-colours`
 
 
 Dec 31, later: the owner said yes to `nye-drop` (Dec 31, 14:00) and to six Reels about other things, 16:00 each day: `beat-winter` Jan 2, `game-freeze` Jan 3, `beat-car` Jan 4, `quiz-faster` Jan 5, `ask-headphone` Jan 6, `ears-timer` Jan 7. Keep them when refilling, and pick new topics instead of repeating these. He wants more of this kind.
+
+## Steady rate, from Dec 31, 2026 (this replaces the hourly rule above)
+
+The owner asked for a steady rate with comments and real clients instead of a post every hour. 87 posts in a week had brought 12 followers and no comments.
+
+- At most 4 feed posts a day, at 12:00, 16:00, 18:00 and 19:00. Nothing is made just to fill a slot, so an empty slot is fine.
+- 12:00 and 19:00: the `grime-` and `song-` Reels he asked to keep.
+- 16:00: one DJ lesson, sound toy or fun one a day. The `les-`, `toy-` and `bl-` Reels that were stacked on Dec 31 and Jan 1 are now spread one a day up to Jan 21.
+- 18:00: weddings, parties, schools and company events.
+- `"collab": ["hersky.ott"]` on a Reel invites @hersky.ott as a collaborator. At most one a week. It shows on that account only if he accepts it in the Instagram app.
+- Every caption still ends with one easy question.
