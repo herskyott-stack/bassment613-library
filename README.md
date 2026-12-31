@@ -11,3 +11,5 @@ Dec 28 refill (Dec 30 to Jan 1): `les-*` are DJ lessons you can hear, `toy-*` ar
 Dec 28: `bl-*` are HERSKY Backline (piano app) videos the owner asked for. Reels Dec 28 to Jan 1 at 17:00 (order 4), YouTube Jan 7 and Jan 12 to 15. Keep them when refilling.
 
 Items whose id starts with `wed-` (from Dec 29, order 4, 18:00) are the 3D wedding app videos the owner approved on Dec 28. Keep them when refilling or rebuilding queue.json.
+
+Dec 31: the owner said yes to nine wedding Reels. `wed-songqueue`, `wed-colours` and `wed-moments` have new openings (they used to start on a black screen). `wed-entrance` is a new video and caption: he says the grand entrance should always be the couple's own special song, never one we made. New, 18:00 each day: `wed-dinner` Jan 4, `wed-walkup` Jan 5, `wed-firstdance` Jan 6, `wed-banned` Jan 7, `wed-lastsong` Jan 8. He also asked for more posts about different things, not only weddings.
