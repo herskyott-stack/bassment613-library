@@ -13,3 +13,6 @@ Dec 28: `bl-*` are HERSKY Backline (piano app) videos the owner asked for. Reels
 Items whose id starts with `wed-` (from Dec 29, order 4, 18:00) are the 3D wedding app videos the owner approved on Dec 28. Keep them when refilling or rebuilding queue.json.
 
 Dec 31: the owner said yes to nine wedding Reels. `wed-songqueue`, `wed-colours` and `wed-moments` have new openings (they used to start on a black screen). `wed-entrance` is a new video and caption: he says the grand entrance should always be the couple's own special song, never one we made. New, 18:00 each day: `wed-dinner` Jan 4, `wed-walkup` Jan 5, `wed-firstdance` Jan 6, `wed-banned` Jan 7, `wed-lastsong` Jan 8. He also asked for more posts about different things, not only weddings.
+
+
+Dec 31, later: the owner said yes to `nye-drop` (Dec 31, 14:00) and to six Reels about other things, 16:00 each day: `beat-winter` Jan 2, `game-freeze` Jan 3, `beat-car` Jan 4, `quiz-faster` Jan 5, `ask-headphone` Jan 6, `ears-timer` Jan 7. Keep them when refilling, and pick new topics instead of repeating these. He wants more of this kind.
