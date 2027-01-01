@@ -1,0 +1,27 @@
+<meta charset=utf8><style>*{margin:0}canvas{display:block}</style><canvas id=c width=1080 height=1920></canvas><script>
+const X=c.getContext('2d'),R='#ff4f55',K='#121314',W='#f1ece2',Y='#ffb020',G='#3ddc97';let S;const PC=[R,W,Y,G];
+function init(s){S=s}
+function wrap(t,w){const o=[];let l='';for(const q of t.split(' ')){const n=l?l+' '+q:q;if(X.measureText(n).width>w&&l){o.push(l);l=q}else l=n}o.push(l);return o}
+function txt(t,x,y,sz,col,w=936,lh=1.06,f='Anton'){X.font=`${f=='Anton'?400:700} ${sz}px ${f=='Anton'?'Anton':'"Inter Display"'}`;X.fillStyle=col;X.textBaseline='top';const L=wrap(f=='Anton'?t.toUpperCase():t,w);L.forEach((l,i)=>X.fillText(l,x,y+i*sz*lh));return y+L.length*sz*lh}
+function last(j,t){let b=-9;for(const h of S.hits)if(h[1]==j&&h[0]<=t&&h[0]>b)b=h[0];return t-b}
+function wave(pk,x,y,w,h,col,prog){const n=pk.length,bw=w/n;for(let i=0;i<n;i++){const a=Math.max(4,pk[i]**.7*h);X.globalAlpha=prog==null||i/n<prog?1:.32;X.fillStyle=col;X.fillRect(x+i*bw+1,y+h/2-a/2,bw-3,a)}X.globalAlpha=1}
+function rr(x,y,w,h,r){X.beginPath();X.roundRect(x,y,w,h,r);X.fill()}
+function pad(j,x,y,w,h,t,on,big){const v=S.V[j],d=last(j,t),hit=on?Math.exp(-d*9):0,col=PC[j%4];X.save();X.translate(x+w/2,y+h/2);X.scale(1+hit*.04,1+hit*.04);X.translate(-w/2,-h/2);
+ X.fillStyle=on?col:'#232527';rr(0,0,w,h,22);if(hit>.02){X.fillStyle=`rgba(255,255,255,${hit*.45})`;rr(0,0,w,h,22)}
+ const ink=on?K:'#77797c';wave(v.pk,30,big?60:34,w-60,h-(big?230:150),ink,on&&d<1.2?d/1.2+.02:null);txt(v.label,30,h-(big?140:88),big?92:52,ink,w-50);X.restore()}
+function sec(t){let s=S.secs[0];for(const q of S.secs)if(q.t<=t+1e-4)s=q;return s}
+function foot(){txt('BASSMENT 613',72,1560,44,W);X.font='700 36px "Inter Display"';X.fillStyle='#b9b4aa';X.fillText('Real sounds from our library',350,1566)}
+function end(t,s){const u=t-s.t;X.fillStyle=R;X.fillRect(0,0,1080,1920);const b=txt(S.end,72,330,150,K);txt('Hear the library free',72,b+60,54,K,936,1.2,'i');txt('thecapitaltea.ca/samples',72,b+128,54,K,936,1.2,'i');
+ const m=Math.min(...S.V.map((_,j)=>last(j,t)));const k=1+.07*Math.exp(-m*8);X.save();X.translate(800,1500);X.scale(k,k);X.fillStyle=K;X.beginPath();X.arc(0,0,430,0,7);X.fill();X.strokeStyle=W;X.lineWidth=6;for(const r of[385,340,295]){X.beginPath();X.arc(0,0,r,0,7);X.stroke()}X.fillStyle=W;X.beginPath();X.arc(0,0,130,0,7);X.fill();X.restore();txt('BASSMENT 613',72,240,48,K)}
+function steps(t,s,act){const q=Math.floor((t-s.t)/S.st+1e-3)%16,y0=1290,ch=52;S.V.forEach((v,j)=>{for(let i=0;i<16;i++){const x=72+i*58.5,o=v.pat[i]=='x',a=act.includes(j);X.fillStyle=o?(a?PC[j%4]:'#3b3d40'):(i%4==0?'#26282a':'#1c1e20');rr(x,y0+j*ch,50,42,7);if(i==q&&a){X.fillStyle='rgba(255,255,255,'+(o?.55:.14)+')';rr(x,y0+j*ch,50,42,7)}}})}
+function draw(t){const s=sec(t);X.fillStyle=K;X.fillRect(0,0,1080,1920);if(s.k=='end')return end(t,s);
+ if(S.kind=='beat'){const A=s.k=='full'?[0,1,2,3]:s.k=='build'?s.act:[s.j];
+  if(s.k=='solo'){txt(['First','Then','Plus','And'][s.j],72,250,84,W);pad(s.j,72,390,936,820,t,true,true)}
+  else{txt(s.k=='build'?S.V[A[A.length-1]].label:S.hook,72,240,S.hook.length>22?112:124,W);for(let j=0;j<4;j++)pad(j,72+(j%2)*480,520+(j>>1)*370,456,346,t,A.includes(j));steps(t,s,A)}foot()}
+ if(S.kind=='snare'){txt(S.hook,72,240,150,W);S.V.forEach((v,j)=>{const y=450+j*350,on=s.j==j;pad(j,262,y,746,320,t,on);txt('ABC'[j],92,y+60,190,on?PC[j]:'#4a4c4f')});foot()}
+ if(S.kind=='door'){const A=s.k=='full'?2:s.j;txt(s.k=='full'?S.hook:['Start with this','Slow it down','Now make it mean'][s.j],72,240,128,W);if(s.k=='full')pad(2,72,560,936,800,t,true,true),0;else pad(A,72,560,936,800,t,true,true);foot()}
+ if(S.kind=='guess'){const a=s.k=='a';txt(a?S.V[s.r].label:S.hook,72,240,a?124:140,a?G:W);X.fillStyle='#232527';rr(72,540,936,380,22);const d=last(s.r,t);wave(S.V[s.r].pk,110,580,860,300,a?G:W,d<1.2?d/1.2+.02:0);
+  s.op.forEach((o,i)=>{const y=960+i*150,ok=a&&i==s.ans;X.fillStyle=ok?G:'#232527';rr(72,y,936,128,18);txt('ABC'[i]+'  '+o,112,y+28,62,ok?K:a?'#6d6f72':W)});
+  if(!a){const q=t-s.t;if(q>3.4){X.fillStyle=R;X.fillRect(72,1440,936*(1-(q-3.4)/1.6),18)}}txt('Round '+(s.r+1)+' of 3',72,1480,44,'#b9b4aa');foot()}
+}
+</script>
