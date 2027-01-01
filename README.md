@@ -29,4 +29,6 @@ The owner asked for a steady rate with comments and real clients instead of a po
 - Every caption still ends with one easy question.
 
 
-Dec 31, noon: the owner said yes to seven more Reels: `dj-bingo` Dec 31 17:00, `tune-moods` Jan 2 10:00, `wait-drop` Jan 2 20:00, `clap-tunnel` Jan 3 10:00, `bass-iceberg` Jan 4 10:00, `sand-notes` Jan 5 10:00, `morse-bass` Jan 5 20:00. Keep them when refilling. He rejected a first "name the genre" quiz because the music was made with synths and did not sound like the real genres: use his own samples for anything that has to sound like a genre.
+Dec 31, noon: the owner said yes to seven more Reels: `dj-bingo` Jan 1 20:00 (it missed Dec 31 17:00, because the posting task did not run at that hour), `tune-moods` Jan 2 10:00, `wait-drop` Jan 2 20:00, `clap-tunnel` Jan 3 10:00, `bass-iceberg` Jan 4 10:00, `sand-notes` Jan 5 10:00, `morse-bass` Jan 5 20:00. Keep them when refilling. He rejected a first "name the genre" quiz because the music was made with synths and did not sound like the real genres: use his own samples for anything that has to sound like a genre.
+
+Jan 1: the posting task runs at 10, 12, 16, 18, 19 and 20. Anything queued at another hour is never posted, so use only those hours. 10:00 and 20:00 are for Reels the owner has said yes to.
